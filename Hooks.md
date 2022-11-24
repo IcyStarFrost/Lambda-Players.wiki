@@ -1,6 +1,8 @@
-# Hooks
-*These are all the hooks you can use in `hook.Add()` to extend upon Lambda's features*
+# Introduction
 
+Here you will find every hook you can use with `hook.Add()` to extend upon any of Lambda's Features
+
+# Hooks
 
 ***
 ### `LambdaOnConvarsCreated`
