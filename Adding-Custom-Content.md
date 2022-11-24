@@ -1,4 +1,8 @@
-$\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
+## Introduction
+Here you will learn how to add custom content to your Lambda Players.
+
+
+$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
 
 
@@ -202,5 +206,5 @@ Remember you have to create the folders as they are not automatically created fo
 
 ***
 
-$\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
+$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
