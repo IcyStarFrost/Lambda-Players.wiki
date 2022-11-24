@@ -4,35 +4,39 @@
 
 ***
 ### `LambdaOnConvarsCreated`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
 Called when all default convars have been created. Use this hook if you want use the `CreateLambdaConvar()` function to create custom convars for Lambda Players externally. See lambdaplayers/autorun_includes/shared/convars.lua
 
 
 ***
 ### `LambdaOnConCommandsCreated`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
-Called when all default console commands have been created. Use this hook if you want use the `CreateLambdaConsoleCommand()` function to create custom console commands for Lambda Players externally See lambdaplayers/autorun_includes/shared/d_consolecommands.lua
+Called when all default console commands have been created. Use this hook if you want use the `CreateLambdaConsoleCommand()` function to create custom console commands for Lambda Players externally
+
+See lambdaplayers/autorun_includes/shared/d_consolecommands.lua
 
 
 ***
 ### `LambdaOnProfilePanelLoaded`
 $\color{orange}\textsf{\normalsize Client-Side / Shared}$
 
-Called when the Profile Panel has been loaded. Use this hook if you want to add more settings to the Profile Panel using `LambdaCreateProfileSetting()` See lambdaplayers/autorun_includes/shared/z_z_lambda_profilepanelextras.lua
+Called when the Profile Panel has been loaded. Use this hook if you want to add more settings to the Profile Panel using `LambdaCreateProfileSetting()` 
+
+See lambdaplayers/autorun_includes/shared/z_z_lambda_profilepanelextras.lua
 
 
 ***
 ### `LambdaCanTarget( Entity Lambda, Entity Target )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player wants to know if they can attack someone. Return true to make them not attack the target
 
 
 ***
 ### `LambdaOnLoadPickupFuncs`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 *Pickup functions are the functions called when a Lambda Player wants to "pickup" a entity. For example, healing with a medkit and gaining armor by armor battery*
 
@@ -41,14 +45,16 @@ Called when all default pickup functions have been loaded. Use this hook if you 
 
 ***
 ### `LambdaOnVoiceTypesRegistered`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
-Called when all default voice types ( idle, kill, death, ect ) have been registered and before the file system has loaded them. Use this hook if you want to create custom voice types using  `LambdaRegisterVoiceType()`. See lambdaplayers/autorun_includes/shared/d_registervoicetypes.lua
+Called when all default voice types ( idle, kill, death, ect ) have been registered and before the file system has loaded them. Use this hook if you want to create custom voice types using  `LambdaRegisterVoiceType()`. 
+
+See lambdaplayers/autorun_includes/shared/d_registervoicetypes.lua
 
 
 ***
 ### `LambdaOnProfileApplied( Entity lambda, Table profileinfo )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Profile is applied onto a Lambda Player. See function `:ExportLambdaInfo()` for profileinfo table structure
 
@@ -60,23 +66,25 @@ Called when a Lambda Profile is applied onto a Lambda Player. See function `:Exp
 
 ***
 ### `LambdaOnUAloaded`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 *Universal Actions or UActions are functions that randomly get called during a Lambda's life. Example of a UAction being weapon switching.*
 
-Called when all default UActions have been made. Use this hook if you want add a function to the UActions with `AddUActionToLambdaUA()` See lambdaplayers/lambda/sv_x_universalactions.lua
+Called when all default UActions have been made. Use this hook if you want add a function to the UActions with `AddUActionToLambdaUA()` 
+
+See lambdaplayers/lambda/sv_x_universalactions.lua
 
 
 ***
 ### `LambdaOnToolsLoaded`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
 Called when all default tools are loaded. Use this hook if you want to add custom tools with `AddToolFunctionToLambdaTools()` See lambdaplayers/autorun_includes/shared/lambda_toolguntools.lua
 
 
 ***
 ### `LambdaOnEntLimitsCreated`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
 *Entity limits can help limit a certain type of entity or range of entities. This should be used in conjunction with Tool gun tools that spawn entities or Build functions that spawn untracked entities*
 
@@ -85,7 +93,7 @@ Called when all default Entity Limits have been created. Use this hook if you wa
 
 ***
 ### `LambdaOnBuildFunctionsLoaded`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
 *Build functions are functions that are called when a lambda player wants to build/spawn something. For example, prop spawning is used by this*
 
@@ -94,7 +102,7 @@ Called when all default Building Functions have been loaded. Use this hook if yo
 
 ***
 ### `LambdaOnPersonalitiesLoaded`
-$\color{orange}\textsf{\normalsize Must be Shared!}$
+$\color{white}\textsf{\normalsize Must be Shared!}$
 
 *"Personalities" are functions that have chances ordered from highest to lowest applied to them. When a Lambda Player is in the idle state, each chance will be tested and if it succeeds, the function will run. Personalities are responsible for the decisions on building stuff or fighting*
 
@@ -103,42 +111,42 @@ Called when all default Personality types have been loaded. Use this hook if you
 
 ***
 ### `LambdaOnKilled( Entity lambda, CTakeDamageInfo info  )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player is killed. This hook can be used to add onto the ENT:OnKilled() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnInjured( Entity lambda, CTakeDamageInfo info )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player takes damage. This hook can be used to add onto the ENT:OnInjured() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnOtherKilled( Entity lambda, Entity victim, CTakeDamageInfo info )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a someone that is not the Lambda Player dies. This hook can be used to add onto the ENT:OnOtherKilled() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnThink( Entity lambda, Entity lambdaWeaponEntity )`
-$\color{orange}\textsf{\normalsize Server-Side and Client-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
 
 Called when a Lambda's ENT:Think() hook runs. This hook can be used to add onto the ENT:Think() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnInitialize( Entity lambda, Entity lambdaWeaponEntity )`
-$\color{orange}\textsf{\normalsize Server-Side and Client-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
 
 Called when a Lambda Player initializes. This hook can be used to add onto the ENT:Initialize() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnStuck( Entity lambda, Number stucktimes )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 *stucktimes is a variable that holds how many times the Lambda Player got stuck within the last 10 seconds + now*
 
@@ -147,13 +155,13 @@ Called when a Lambda Player gets stuck. This hook can be used to make a custom u
 
 ***
 ### `LambdaOnNoclip( Entity lambda, Bool DesiredState )`
-$\color{orange}\textsf{\normalsize Server-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player wants to change their NoClip state. If DesiredState = true, the Lambda Player wants to noclip. If false, the Lambda Player wants to exit noclip. Return true to completely block the event
 
 
 ***
 ### `LambdaOnRemove( Entity lambda )`
-$\color{orange}\textsf{\normalsize Server-Side and Client-Side}$
+$\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
 
 Called when a Lambda Player is removed from the game.
