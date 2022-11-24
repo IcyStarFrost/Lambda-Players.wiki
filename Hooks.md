@@ -175,3 +175,16 @@ Called when a Lambda Player wants to change their NoClip state. If DesiredState 
 $\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
 
 Called when a Lambda Player is removed from the game.
+
+
+
+***
+### `LambdaCanSwitchWeapon( Entity lambda, String weaponclass )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda Player wants to switch to a certain weapon. Return true to prevent them from switching to the provided weaponclass. 
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> This is only called by `:SwitchToRandomWeapon()` and `:SwitchToLethalWeapon()`
+
+
+
