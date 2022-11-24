@@ -39,7 +39,13 @@ This is a pretty basic template to start with but anyways let's start changing v
 
 ![image](https://user-images.githubusercontent.com/109770359/203846502-9bb782f7-18d1-4565-b81b-263ff7b2e5da.png)
 
-I have changed the classname to weaponizedtoolgun, added the toolgun model, made a custom origin on where the weapon came from, set the pretty name, set the holdtype to revolver, and mark the weapon as lethal. Now I will begin to make it be functional
+I have changed the classname to weaponizedtoolgun, added the toolgun model, made a custom origin on where the weapon came from, set the pretty name, set the holdtype to revolver, and mark the weapon as lethal.
+
+$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+`When making weapon classnames make sure you only use normal alphabet letters and numbers! DO NOT ADD SPACES IN CLASSNAMES OR ELSE YOU WILL RUN INTO ISSUES!`
+
+
+Now I will begin to make it be functional
 
 ![image](https://user-images.githubusercontent.com/109770359/203848306-545de309-42ef-4611-83e1-c7fa74502f02.png)
 
