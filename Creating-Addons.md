@@ -1,3 +1,6 @@
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> When you are creating addons for Lambda Players, it is prefered you add [LambdaPlayers] as the first thing in your addon name just so it's easy to search for addons that add stuff to Lambda Players.
+
 ## Profile Pictures
 Addons that add profile pictures should have the following file path:
 <br>`ADDONNAME/materials/lambdaplayers/custom_profilepictures/( Any .png/.jpg image files)`
