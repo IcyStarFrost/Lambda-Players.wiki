@@ -6,4 +6,4 @@ Custom Profile Pictures can be added by putting .png and .jpg images in this fol
 
 Addons that add profile pictures should have this file path: `ADDONNAME/materials/lambdaplayers/custom_profilepictures/( Any .png/.jpg image files)`
 
-# Remember to Update Lambda Data after any changes if you are in-game!
+**Remember to Update Lambda Data after any changes if you are in-game!**
