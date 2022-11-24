@@ -40,7 +40,9 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 *Pickup functions are the functions called when a Lambda Player wants to "pickup" a entity. For example, healing with a medkit and gaining armor by armor battery*
 
-Called when all default pickup functions have been loaded. Use this hook if you want to add pickup support for a specific entity using `LambdaPlayers_AddItemPickup()` See lambdaplayers/autorun_includes/server/globals.lua
+Called when all default pickup functions have been loaded. Use this hook if you want to add pickup support for a specific entity using `LambdaPlayers_AddItemPickup()`
+
+See lambdaplayers/autorun_includes/server/globals.lua
 
 
 ***
@@ -56,7 +58,9 @@ See lambdaplayers/autorun_includes/shared/d_registervoicetypes.lua
 ### `LambdaOnProfileApplied( Entity lambda, Table profileinfo )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Profile is applied onto a Lambda Player. See function `:ExportLambdaInfo()` for profileinfo table structure
+Called when a Lambda Profile is applied onto a Lambda Player. 
+
+See function `:ExportLambdaInfo()` for profileinfo table structure
 
 
 # Lambda Player Addon Hooks
@@ -88,7 +92,9 @@ $\color{white}\textsf{\normalsize Must be Shared!}$
 
 *Entity limits can help limit a certain type of entity or range of entities. This should be used in conjunction with Tool gun tools that spawn entities or Build functions that spawn untracked entities*
 
-Called when all default Entity Limits have been created. Use this hook if you want to make custom entity limits with `CreateLambdaEntLimit()` See lambdaplayers/autorun_includes/shared/lambda_entitylimits AND lambdaplayers/lambda/sv_entitylimits.lua
+Called when all default Entity Limits have been created. Use this hook if you want to make custom entity limits with `CreateLambdaEntLimit()` 
+
+See lambdaplayers/autorun_includes/shared/lambda_entitylimits AND lambdaplayers/lambda/sv_entitylimits.lua
 
 
 ***
@@ -97,7 +103,9 @@ $\color{white}\textsf{\normalsize Must be Shared!}$
 
 *Build functions are functions that are called when a lambda player wants to build/spawn something. For example, prop spawning is used by this*
 
-Called when all default Building Functions have been loaded. Use this hook if you want to add custom building functions with `AddBuildFunctionToLambdaBuildingFunctions()` See lambdaplayers/autorun_includes/shared/lambda_x_buildingfunctions.lua
+Called when all default Building Functions have been loaded. Use this hook if you want to add custom building functions with `AddBuildFunctionToLambdaBuildingFunctions()` 
+
+See lambdaplayers/autorun_includes/shared/lambda_x_buildingfunctions.lua
 
 
 ***
@@ -106,7 +114,9 @@ $\color{white}\textsf{\normalsize Must be Shared!}$
 
 *"Personalities" are functions that have chances ordered from highest to lowest applied to them. When a Lambda Player is in the idle state, each chance will be tested and if it succeeds, the function will run. Personalities are responsible for the decisions on building stuff or fighting*
 
-Called when all default Personality types have been loaded. Use this hook if you want to create custom personality types with LambdaCreatePersonalityType() See lambdaplayers/autorun_includes/shared/lambda_personalityfuncs.lua
+Called when all default Personality types have been loaded. Use this hook if you want to create custom personality types with LambdaCreatePersonalityType() 
+
+See lambdaplayers/autorun_includes/shared/lambda_personalityfuncs.lua
 
 
 ***
