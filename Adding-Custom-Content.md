@@ -12,7 +12,7 @@ Custom Profile Pictures can be added by putting .png and .jpg images in either o
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> You can create sub folders in custom_profilepictures containing images to be able to organize your image files.
+> You can create sub folders in `custom_profilepictures` containing images to be able to organize your image files.
 
 
 
