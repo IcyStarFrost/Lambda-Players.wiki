@@ -50,4 +50,4 @@ Addons that add sprays should have the following file path:
 
 ## Weapons
 Addons that add new weapons should have the following file path: 
-<br>`ADDONNAME/lua/lambdaplayers/lambda/weapons/( Any weapon .lua file )
+<br>`ADDONNAME/lua/lambdaplayers/lambda/weapons/( Any weapon .lua file )`
