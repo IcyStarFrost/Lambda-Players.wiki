@@ -1,3 +1,5 @@
+## Introduction
+Here you will learn how to upload your custom content to the Garry's Mod Workshop. 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > When you are creating addons for Lambda Players, it is prefered you add [LambdaPlayers] as the first thing in your addon name just so it's easy to search for addons that add stuff to Lambda Players.
 
@@ -42,3 +44,10 @@ Addons that add Voice Profiles should have the following file path:
 ## Sprays
 Addons that add sprays should have the following file path: 
 <br>`ADDONNAME/materials/lambdaplayers/sprays/(Any .VTF, .PNG, .JPG image files here)`
+
+
+***
+
+## Weapons
+Addons that add new weapons should have the following file path: 
+<br>`ADDONNAME/lua/lambdaplayers/lambda/weapons/( Any weapon .lua file )
