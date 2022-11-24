@@ -10,7 +10,7 @@ Before we start, you will need to know the variables used in weapon creation. Ta
 
 If you are done reading weapon code, let's finally begin to code a weapon!
 
-Go to Gmod's Addon folder `C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\addons` and create a addon like this
+Go to Gmod's Addon folder `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\addons` and create a addon like this
 
 ![image](https://user-images.githubusercontent.com/109770359/203844723-b8e75bb5-e82e-439f-8445-805e00bb6984.png)
 
