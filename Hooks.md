@@ -181,7 +181,7 @@ Called when a Lambda Player is removed from the game.
 
 
 ***
-### `LambdaCanSwitchWeapon( Entity lambda, String weaponclass )`
+### `LambdaCanSwitchWeapon( Entity lambda, String weaponclass, Table weapondata )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player wants to switch to a certain weapon. Return true to prevent them from switching to the provided weaponclass. 
