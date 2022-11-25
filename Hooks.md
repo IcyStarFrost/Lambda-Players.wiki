@@ -132,7 +132,7 @@ Called when a Lambda Player is killed. This hook can be used to add onto the ENT
 ### `LambdaOnInjured( Entity lambda, CTakeDamageInfo info )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Player takes damage. This hook can be used to add onto the ENT:OnInjured() hook each Lambda Player has
+Called when a Lambda Player takes damage. Return true to completely block damage.
 
 
 ***
@@ -195,4 +195,5 @@ Called when a Lambda Player wants to switch to a certain weapon. Return true to 
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player starts moving to a random position while idle
+
 
