@@ -198,11 +198,8 @@ Called when a Lambda Player wants to switch to a certain weapon. Return true to 
 > This is only called by `:SwitchToRandomWeapon()` and `:SwitchToLethalWeapon()`
 
 
-
 ***
-### `LambdaOnWander( Entity lambda, Vector goalposition )`
+### `LambdaOnBeginMove( Entity lambda, Vector goalposition, Bool isonnavmesh )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Player starts moving to a random position while idle
-
-
+Called when a Lambda Player starts moving to a position
