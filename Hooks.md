@@ -139,7 +139,16 @@ Called when a Lambda Player takes damage. Return true to completely block damage
 ### `LambdaOnOtherKilled( Entity lambda, Entity victim, CTakeDamageInfo info )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a someone that is not the Lambda Player dies. This hook can be used to add onto the ENT:OnOtherKilled() hook each Lambda Player has
+Called when someone that is not the Lambda Player dies. This hook can be used to add onto the ENT:OnOtherKilled() hook each Lambda Player has
+
+
+
+***
+### `LambdaOnOtherInjured( Entity lambda, Entity victim, CTakeDamageInfo info, Bool tookdamage )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when someone that is not the Lambda Player takes damage.
+
 
 
 ***
