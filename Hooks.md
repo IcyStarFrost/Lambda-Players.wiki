@@ -56,6 +56,16 @@ Called when all default voice types ( idle, kill, death, ect ) have been registe
 See lambdaplayers/autorun_includes/shared/d_registervoicetypes.lua
 
 
+
+***
+### `LambdaOnRegisterSWEPS`
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+Called when SWEPs are being registered to Lambda's weapons. Use this hook if you want to add support for a specific base or weapon using `LambdaRegisterSWEP()`
+
+See lambdaplayers/autorun_includes/shared/lambda_swepsupporting.lua
+
+
 ***
 ### `LambdaOnProfileApplied( Entity lambda, Table profileinfo )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
