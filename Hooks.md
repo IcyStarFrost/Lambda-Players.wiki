@@ -75,6 +75,15 @@ Called when a Lambda Profile is applied onto a Lambda Player.
 See function `:ExportLambdaInfo()` for profileinfo table structure
 
 
+
+***
+### `LambdaPlayerSay( Entity lambda, String text, Bool teamOnly )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda Players sends a message in Text Chat
+
+
+
 # Lambda Player Addon Hooks
 
 *The hooks below can be used to add onto certain features of the lambdas*
