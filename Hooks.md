@@ -80,7 +80,7 @@ See function `:ExportLambdaInfo()` for profileinfo table structure
 ### `LambdaPlayerSay( Entity lambda, String text, Bool teamOnly )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Players sends a message in Text Chat
+Called when a Lambda Players sends a message in Text Chat. Return "" to block the message or return a non empty string to replace the text
 
 
 
