@@ -204,6 +204,28 @@ Remember you have to create the folders as they are not automatically created fo
 
 
 
+## Text Chat
+Text chat returns with a highly more flexible system for both users and developers.
+
+Let's start with adding your own custom text lines.
+
+In the Panels category, you will find the Text Panel
+
+![image](https://user-images.githubusercontent.com/109770359/205150856-7db52151-16c2-4f09-92c2-e22414556362.png)
+
+
+Press the button and you'll see something like this
+
+![image](https://user-images.githubusercontent.com/109770359/205151439-3d2d5345-9814-4b1d-8c71-f02b9efb9d5a.png)
+
+
+At the bottom of each Text Type you'll see a text box you can use to add text lines with. Simply just type in a line and press enter 
+
+![image](https://user-images.githubusercontent.com/109770359/205151716-1477db40-9795-4293-8d12-9e71c98f74da.png)
+
+
+That's literally it.
+
 ***
 
 $\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
