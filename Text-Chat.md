@@ -23,4 +23,3 @@ Key Words are words that are replaced before a message is sent by a Lambda Playe
 - `/keyent/`  |  This will be replaced by a key Entity's name.
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > /keyent/ should only be used in supported Text Types!
-- `/selfweapon/`  |  This will be replaced the Lambda's current weapon name
