@@ -8,7 +8,9 @@ Here you will find every hook you can use with `hook.Add()` to extend upon any o
 ### `LambdaOnConvarsCreated`
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
-Called when all default convars have been created. Use this hook if you want use the `CreateLambdaConvar()` function to create custom convars for Lambda Players externally. See lambdaplayers/autorun_includes/shared/convars.lua
+Called when all default convars have been created. Use this hook if you want use the `CreateLambdaConvar()` function to create custom convars for Lambda Players externally. 
+
+See lambdaplayers/autorun_includes/shared/convars.lua
 
 
 ***
@@ -104,7 +106,9 @@ See lambdaplayers/lambda/sv_x_universalactions.lua
 ### `LambdaOnToolsLoaded`
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
-Called when all default tools are loaded. Use this hook if you want to add custom tools with `AddToolFunctionToLambdaTools()` See lambdaplayers/autorun_includes/shared/lambda_toolguntools.lua
+Called when all default tools are loaded. Use this hook if you want to add custom tools with `AddToolFunctionToLambdaTools()` 
+
+See lambdaplayers/autorun_includes/shared/lambda_toolguntools.lua
 
 
 ***
