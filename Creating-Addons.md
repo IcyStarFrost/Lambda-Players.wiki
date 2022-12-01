@@ -12,8 +12,11 @@ Addons that add profile pictures should have the following file path:
 ***
 
 ## Names
+
+Text files or JSONs must have their file extensions renamed to .vmt in order for them to be able to be uploaded to the workshop!
+
 Addons that add custom names should have the following file path:
-<br>`ADDONNAME/materials/lambdaplayers/data/customnames/( Any exported nameexport.json or .txt files here)`
+<br>`ADDONNAME/materials/lambdaplayers/data/customnames/( .VMT files here )`
 
 
 
