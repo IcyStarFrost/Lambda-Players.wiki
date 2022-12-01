@@ -1,1 +1,25 @@
-t
+# Introduction
+Here you will find documentation on each default Text Type and all default Key Words
+
+***
+## Text Types
+
+What are Text Types? Text Types are the type of text that will be used in a certain situation. For example, the text type `deathbyplayer` has lines specific to the event when a Lambda is killed by other Lambdas or by Real Players. Basically similar to Voice Types.
+
+- `idle`  |  These are Text Lines that are randomly used while a Lambda Player is in their idle state
+- `deathbyplayer`  |  These are Text Lines that are used when a Lambda Player is killed by a Lambda or a Real Player | Key Word `/keyent/` can be used here
+- `kill`  |  These are Text Lines that are used when a Lambda Player kills a Lambda or a Real Player | Key Word `/keyent/` can be used here
+- `response`  |  These are Text Lines that are used when a Lambda Player responds to a Real Player's message or a Lambda's Message | Key Word `/keyent/` can be used here
+
+***
+
+## Key Words
+Key Words are words that are replaced before a message is sent by a Lambda Player. For example, Key Word `/rndply/` will be replaced with the name of a random Real Player or Lambda Player.
+
+- `/rndply/`  |  This will be replaced by a random Player's or Lambda's name
+- `/map/`  |  This will be replaced by the current map
+- `/self/` | This will be replaced by the Lambda who sent the message name
+- `/servername/`  |  This will be replaced by the Server's Host Name
+- `/keyent/`  |  This will be replaced by a key Entity's name.
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> /keyent/ should only be used in supported Text Types!
