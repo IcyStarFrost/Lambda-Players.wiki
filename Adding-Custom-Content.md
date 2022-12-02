@@ -228,5 +228,35 @@ That's literally it.
 
 ***
 
+## Text Profiles
+Similar to Voice Profiles except for Text Chat Lines. Text Profiles allows you to make a specific set of text lines to fit whatever goal you want. For example, making a Text Profile for someone that is usually toxic or a Text Profile for someone who is chill.
+
+To create a Text Profile, start by creating the Text Profile folder in either of these directories;
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles`
+
+or
+
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\textprofiles`
+
+After that, create a folder with whatever name you want your Text Profile to have. 
+`Example: DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\shane`
+
+Lastly, put any JSON formatted or newline formatted text files into your Text Profile.
+
+*Newline format looks like this*
+
+![image](https://user-images.githubusercontent.com/109770359/205223109-0054b7c1-2aec-49c7-a36d-9c2f8b0bed71.png)
+
+
+$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+Your text file names must be exact same as a existing Text Type! If you don't know any of the default Text Types please read here https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat#text-types If you are adding to a Text Type added by a addon, either see if the addon documented the new Text Types or visit the Text Panel in game and it will show you a exact Text Type name like: ![image](https://user-images.githubusercontent.com/109770359/205222088-017d2f13-2c83-4706-bfa3-6f8e599f1057.png)
+
+
+`Example: DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\idle.txt  |  Lambdas using this Text Profile will now use whatever is in the idle text file`
+
+`Example 2: DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\deathbyplayer.txt  |  Lambdas using this Text Profile will now use whatever is in the deathbyplayer text file when they are killed by a player`
+
+That is all that's to Text Profiles. It's that simple!
+
 $\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
