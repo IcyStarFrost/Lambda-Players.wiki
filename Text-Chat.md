@@ -7,7 +7,8 @@ Here you will find documentation on each default Text Type and all default Key W
 What are Text Types? Text Types are the type of text that will be used in a certain situation. For example, the text type `deathbyplayer` has lines specific to the event when a Lambda is killed by other Lambdas or by Real Players. Basically similar to Voice Types.
 
 - `idle`  |  These are Text Lines that are randomly used while a Lambda Player is in their idle state
-- `deathbyplayer`  |  These are Text Lines that are used when a Lambda Player is killed by a Lambda or a Real Player | Key Word `/keyent/` can be used here
+- `deathbyplayer`  |  These are Text Lines that are used when a Lambda Player is killed by a Lambda or a Real Player. | Key Word `/keyent/` can be used here
+- `death`  |  These are Text Lines that are used when a Lambda Player dies by anything this is not a player or Lambda | Key Word `/keyent/` can be used here
 - `kill`  |  These are Text Lines that are used when a Lambda Player kills a Lambda or a Real Player | Key Word `/keyent/` can be used here
 - `response`  |  These are Text Lines that are used when a Lambda Player responds to a Real Player's message or a Lambda's Message | Key Word `/keyent/` can be used here
 
