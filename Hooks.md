@@ -86,6 +86,14 @@ Called when a Lambda Players sends a message in Text Chat. Return "" to block th
 
 
 
+***
+### `LambdaAddKeyWords`
+$\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
+
+Called when the addon adds Key Words to the valid list of key words. Use this hook if you want to add custom Key Words with `LambdaAddTextChatKeyWord()` See autorun_includes/shared/lambda_textchatkeywords.lua
+
+
+
 # Lambda Player Addon Hooks
 
 *The hooks below can be used to add onto certain features of the lambdas*
