@@ -98,6 +98,8 @@ Called when the addon adds Key Words to the valid list of key words. Use this ho
 ### `LambdaGetDisplayColor( Entity lambda, Player ply )`
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
+*ply is the Player we are getting the Color for*
+
 Called when the addon wants to get the Display Color for a specific Lambda Player. Return a `Color()` to be used as a override
 
 
