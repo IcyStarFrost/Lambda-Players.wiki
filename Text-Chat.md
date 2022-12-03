@@ -23,6 +23,8 @@ Key Words are words that are replaced before a message is sent by a Lambda Playe
 - `/servername/`  |  This will be replaced by the Server's Host Name
 - `/nearprop/`  |  This will be replaced by the nearest prop's name
 - `/nearply/`  |  This will be replaced by the nearest player or lambda's name
+- `/selfdeaths/`  |  This will be replaced by how many deaths the Lambda has
+- `/selfkills/`  |  This will be replaced by how many kills the Lambda has
 - `/keyent/`  |  This will be replaced by a key Entity's name.
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > /keyent/ should only be used in supported Text Types!
