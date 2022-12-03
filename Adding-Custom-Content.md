@@ -226,6 +226,8 @@ At the bottom of each Text Type you'll see a text box you can use to add text li
 
 That's literally it.
 
+
+
 ***
 
 ## Text Profiles
@@ -249,14 +251,21 @@ Lastly, put any JSON formatted or newline formatted text files into your Text Pr
 
 
 $\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
-Your text file names must be exact same as a existing Text Type! If you don't know any of the default Text Types please read here https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat#text-types If you are adding to a Text Type added by a addon, either see if the addon documented the new Text Types or visit the Text Panel in game and it will show you a exact Text Type name like: ![image](https://user-images.githubusercontent.com/109770359/205222088-017d2f13-2c83-4706-bfa3-6f8e599f1057.png)
+Your text file names must be exact same as a existing Text Type! If you don't know any of the default Text Types please read here https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat#text-types If you are adding to a Text Type added by an addon, either see if the addon documented the new Text Types or visit the Text Panel in game and it will show you a exact Text Type name like: ![image](https://user-images.githubusercontent.com/109770359/205222088-017d2f13-2c83-4706-bfa3-6f8e599f1057.png)
 
+Examples:
 
-`Example: DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\idle.txt  |  Lambdas using this Text Profile will now use whatever is in the idle text file`
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\idle.txt`<br>
+Lambdas using this Text Profile will now use whatever is in the idle text file
 
-`Example 2: DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\deathbyplayer.txt  |  Lambdas using this Text Profile will now use whatever is in the deathbyplayer text file when they are killed by a player`
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\deathbyplayer.txt`<br>
+Lambdas using this Text Profile will now use whatever is in the deathbyplayer text file when they are killed by a player
 
 That is all that's to Text Profiles. It's that simple!
+
+
+
+***
 
 $\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
