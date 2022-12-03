@@ -234,3 +234,23 @@ Called when a Lambda Player wants to switch to a certain weapon. Return true to 
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player starts moving to a position
+
+
+
+***
+### `LambdaOnLandOnGround( Entity lambda, Entity ent )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+*ent is the entity we landed on*
+
+Called when a Lambda Player lands on the ground
+
+
+***
+### `OnLeaveGround( Entity lambda, Entity ent )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+*ent is the entity the Lambda "jumped" from*
+
+Called when a Lambda Player leaves the ground
+
