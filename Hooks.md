@@ -390,3 +390,10 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player leaves the ground
 
+
+
+***
+### `LambdaOnInternalKilled( Entity lambda )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda Player is considered dead internally and is gonna be removed and recreated. Return true to prevent a copy of the lambda from spawning
