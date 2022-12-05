@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 Here you will find documentation on each default Text Type and all default Key Words
 
 ***
