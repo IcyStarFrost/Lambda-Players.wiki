@@ -237,14 +237,12 @@ That's literally it.
 Similar to Voice Profiles except for Text Chat Lines. Text Profiles allows you to make a specific set of text lines to fit whatever goal you want. For example, making a Text Profile for someone that is usually toxic or a Text Profile for someone who is chill.
 
 To create a Text Profile, start by creating the Text Profile folder in either of these directories;
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles`
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles`
+<br>or
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\textprofiles`
 
-or
-
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\textprofiles`
-
-After that, create a folder with whatever name you want your Text Profile to have. 
-`Example: DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\shane`
+After that, create a folder with whatever name you want your Text Profile to have;
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\shane`
 
 Lastly, put any JSON formatted or newline formatted text files into your Text Profile.
 
