@@ -114,3 +114,6 @@ After that it will show up in the "My Workshop" tab and automatically load the s
 
 The final step is giving your newly uploaded content a description, extra images if you have any and to make it public if you want to. All of this is possible directly on the workshop page of your addon since you are the creator.
 <br>![ss (2022-12-05 at 02 22 38)](https://user-images.githubusercontent.com/9823203/205647608-8944e27c-b389-4b5c-92ae-bb2c4d470542.png)
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> It is recommended to put the Lambda Players workshop addon as a required item.
