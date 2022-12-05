@@ -401,16 +401,16 @@ Called when a Lambda Player leaves the ground
 
 
 ***
-### `LambdaOnInternalKilled( Entity lambda )`
+### `LambdaPreRecreated( Entity lambda )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Player is considered dead internally and is gonna be removed and recreated. Return true to prevent a copy of the lambda from spawning. Called before LambdaOnRecreated
+Called before a Lambda Player is gonna be removed and recreated. Return true to prevent a copy of the lambda from spawning. Called before `LambdaPostRecreated`
 
 
 ***
-### `LambdaOnRecreated( Entity newlambda )`
+### `LambdaPostRecreated( Entity newlambda )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Player is recreated from dying internally
+Called after a Lambda Player is recreated. Called after `LambdaPreRecreated`
 
 
