@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 Here you can find official addons for Lambda Players 
 
 
-# Friend System
+## Friend System
 
 The Friend System allows Lambdas to be able to be friends with each other and Real Players.
 
