@@ -59,7 +59,7 @@ Addons that add new weapons should have the following file path:
 
 
 ## Uploading Addon
-### Using gmplublisher
+### Using gmpublisher
 When you open up gmpublisher you should get a screen with all your previously uploaded addon and a **[publish new]** button
 <br>![ss (2022-12-05 at 12 00 09)](https://user-images.githubusercontent.com/9823203/205639465-a1642025-7df8-4852-a595-ffbc77559c04.png)
 <br>You'll need to press that button and it will bring up the addon creation menu.
@@ -116,4 +116,4 @@ The final step is giving your newly uploaded content a description, extra images
 <br>![ss (2022-12-05 at 02 22 38)](https://user-images.githubusercontent.com/9823203/205647608-8944e27c-b389-4b5c-92ae-bb2c4d470542.png)
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> It is recommended to put the Lambda Players workshop addon as a required item.
+> It is recommended to put the Lambda Players workshop addon as a required item for your addon.
