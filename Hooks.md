@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 Here you will find every hook you can use with `hook.Add()` to extend upon any of Lambda's Features
 
-# Hooks
+## Hooks
 
 ***
 ### `LambdaOnConvarsCreated`
@@ -200,7 +200,7 @@ Called when a Real Player stops talking in voice chat
 
 
 
-# Lambda Player Addon Hooks
+## Lambda Player Addon Hooks
 
 *The hooks below can be used to add onto certain features of the lambdas*
 
