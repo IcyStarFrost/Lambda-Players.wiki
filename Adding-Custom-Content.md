@@ -63,6 +63,7 @@ For example, if your idle voices lines are located in
 See Voice Profiles to see a explanation of each voice line type.
 
 
+
 ***
 
 ## Voice Profiles
@@ -203,6 +204,8 @@ Remember you have to create the folders as they are not automatically created fo
 > You can add sub-folders in the `sprays` folder for better organization of your sprays.
 
 
+
+***
 
 ## Text Chat
 Text chat returns with a highly more flexible system for both users and developers.
