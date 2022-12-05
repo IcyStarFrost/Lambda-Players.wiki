@@ -192,6 +192,14 @@ $\color{white}\textsf{\normalsize Must be Shared!}$
 Called when the addon wants to get the Display Color for a specific Lambda Player. Return a `Color()` to be used as a override
 
 
+***
+### `LambdaOnRealPlayerEndVoice( Player ply )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Real Player stops talking in voice chat
+
+
+
 # Lambda Player Addon Hooks
 
 *The hooks below can be used to add onto certain features of the lambdas*
