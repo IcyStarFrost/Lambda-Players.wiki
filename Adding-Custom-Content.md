@@ -250,8 +250,11 @@ Lastly, put any JSON formatted or newline formatted text files into your Text Pr
 ![image](https://user-images.githubusercontent.com/109770359/205223109-0054b7c1-2aec-49c7-a36d-9c2f8b0bed71.png)
 
 
-$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
-Your text file names must be the exact same as a existing Text Type! If you don't know any of the default Text Types please read here https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat#text-types If you are adding to a Text Type added by an addon, either see if the addon documented the new Text Types or visit the Text Panel in game and it will show you a exact Text Type name like: ![image](https://user-images.githubusercontent.com/109770359/205222088-017d2f13-2c83-4706-bfa3-6f8e599f1057.png)
+> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> Your text file names must be the exact same as a existing Text Type!
+
+If you don't know any of the default Text Types please read here https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat#text-types<br>
+If you are adding to a Text Type added by an addon, either see if the addon documented the new Text Types or visit the Text Panel in game and it will show you the exact Text Type names like: ![image](https://user-images.githubusercontent.com/109770359/205222088-017d2f13-2c83-4706-bfa3-6f8e599f1057.png)
 
 Examples:
 
