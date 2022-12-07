@@ -425,5 +425,12 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 Called after a Lambda Player is recreated. Called after `LambdaPreRecreated`
 
 
+***
+### `LambdaFootStep( Entity lambda, Vector steppos, Number mattype )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+*for mattype, see https://wiki.facepunch.com/gmod/Enums/MAT*
+
+Called before a Lambda Player plays their footstep sound. Return true to block the default footstep sounds
 
 
