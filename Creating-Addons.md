@@ -10,7 +10,6 @@ Addons that add profile pictures should have the following file path:
 <br>`ADDONNAME/materials/lambdaplayers/custom_profilepictures/( Any .png/.jpg image files)`
 
 
-
 ***
 
 ### Names
@@ -50,6 +49,18 @@ Addons that add Voice Profiles should have the following file path:
 Addons that add sprays should have the following file path: 
 <br>`ADDONNAME/materials/lambdaplayers/sprays/(Any .VTF, .PNG, .JPG image files here)`
 
+***
+
+### Text Chat Lines
+Addons that add new texttypes should have this filepath:
+<br>`ADDONNAME/materials/lambdaplayers/data/texttypes/( JSON formatted or newline formatted text lines .VMT files go here )`
+
+Addons that add **onto** existing texttypes should have this filepath:
+<br>`ADDONNAME/materials/lambdaplayers/texttypes/( JSON formatted or newline formatted text lines .VMT files go here )`
+
+The reason why it's specific is so that they obey properly to either one of these
+
+![image](https://user-images.githubusercontent.com/109770359/206083452-53e9a7bf-8091-4726-92a7-726473905e75.png)
 
 ***
 
