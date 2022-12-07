@@ -45,3 +45,11 @@ This conversation system unlike the Zeta's, can support more than Lambdas/Player
 
 
 https://github.com/IcyStarFrost/lambda_conversation_module
+
+***
+
+## Disconnecting Module
+
+A addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players
+
+https://github.com/IcyStarFrost/lambda-disconnecting-module/tree/master
