@@ -340,6 +340,17 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}
 Called when a Lambda Player initializes. This hook can be used to add onto the ENT:Initialize() hook each Lambda Player has
 
 
+
+***
+### `LambdaAIInitialize( Entity lambda )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+*This is called by the `ENT:RunBehaviour()` hook*
+
+Called when a Lambda Player's AI Initializes and begins to run their states. Called after `LambdaOnInitialize`
+
+
+
 ***
 ### `LambdaOnStuck( Entity lambda, Number stucktimes )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
@@ -412,5 +423,7 @@ Called before a Lambda Player is gonna be removed and recreated. Return true to 
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called after a Lambda Player is recreated. Called after `LambdaPreRecreated`
+
+
 
 
