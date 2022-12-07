@@ -13,6 +13,8 @@ The Friend System allows Lambdas to be able to be friends with each other and Re
 https://github.com/IcyStarFrost/lambda-players-friendsystem
 ![image](https://user-images.githubusercontent.com/109770359/204051296-28272f86-513e-4283-acdf-5a121152fd88.png)
 
+***
+
 ## Music Dancing
 
 This addon allows your Lambda Players to dance to anything that emits music!
@@ -20,3 +22,13 @@ This addon allows your Lambda Players to dance to anything that emits music!
 ![ezgif-5-4e58201bb5](https://user-images.githubusercontent.com/109770359/206311804-68c157ff-f4fe-4907-9a64-4485208ac120.gif)
 
 https://github.com/IcyStarFrost/lambda-musicdancing/tree/master
+
+***
+
+## Lambda Sparta Fists Weapon
+
+This addon adds a very powerful fists weapon that will annihilate things in one hit within a AOE attack.
+
+![ezgif-5-68de0062f9](https://user-images.githubusercontent.com/109770359/206312517-b1986bf4-217d-49ba-9e2d-feb12d06e7ff.gif)
+
+https://github.com/IcyStarFrost/lambda-sparta 
