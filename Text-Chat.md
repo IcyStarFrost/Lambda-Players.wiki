@@ -49,3 +49,12 @@ Conditional Key words are words that will test if certain conditions are met and
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > |keyentishost| must be used where ever /keyent/ is supported or it won't work as intended!
+
+- `|amtime|`  |  Text Lines with this Key Word can only be used if the current time is in the night/morning ( AM )
+- `|pmtime|`  |  Text Lines with this Key Word can only be used if the current time is in the noon/afternoon/evening ( PM )
+- `|christmas|`  |  Text Lines with this Key Word can only be used if it is currently Christmas
+- `|newyears|`  | Text Lines with this Key Word can only be used if it is currently New Years
+- `|addonbirthday|`  |  Text Lines with this Key Word can only be used if it is currently the addon's birthday
+- `|thanksgiving|`  |  Text Lines with this Key Word can only be used if it is currently Thanksgiving
+- `|4thjuly|`  |  Text Lines with this Key Word can only be used if it is currently the 4th of July
+- `|easter|`  |  Text Lines with this Key Word can only be used if it is currently Easter
