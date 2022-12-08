@@ -42,3 +42,4 @@ Conditional Key words are words that will test if certain conditions are met and
 - `|highping|`  |  Text Lines with this Key Word can only be used if the Lambda has high ping ( More than 200 )
 - `|crowded|`  |  Text Lines with this Key Word can only be used if there is more than 5 people near the Lambda
 - `|lowhp|`  |  Text Lines with this Key Word can only be used if the Lambda has less than 40% of their health
+- `|alone|`  |  Text Lines with this Key Word can only be used if there is no one near the Lambda within 2000 Source units
