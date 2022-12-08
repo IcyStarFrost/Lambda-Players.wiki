@@ -31,3 +31,8 @@ Key Words are words that are replaced before a message is sent by a Lambda Playe
 - `/weapon/`  |  This will be replaced by the Lambda's current weapon name
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > /keyent/ should only be used in supported Text Types!
+
+## Conditional Key Words
+Conditional Key words are words that will test if certain conditions are met and will allow a text line that has the key words to be used. For example, Conditional Key Word |highping| will only let a text line that has it be used if the Lambda has high ping.
+
+- `|highping|`  |  Text Lines with this Key Word can only be used if the Lambda has high ping ( More than 200 )
