@@ -170,13 +170,21 @@ Called when a Lambda Players sends a message in Text Chat. Return "" to block th
 ### `LambdaAddKeyWords`
 $\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
 
-This hook can be used to add Key Words to list of key words with `LambdaAddTextChatKeyWord()`
+This hook can be used to add Key Words to list of key words with `LambdaAddTextChatKeyWord()` and `LambdaAddConditionalKeyWord()`
 
 ```
 LambdaAddTextChatKeyWord( keyword, replacefunction )
 
+Key words are typically incased with / for example, /self/
 keyword      | String |      The word that will be detected and replaced
 replacefunction( lambda )      | Function |      Return a string in the function to replace the keyword with
+
+
+Conditional Key words are typically incased with | for example, |highping|
+-- keyword      | String |      The word that will be detected and will test the conditionfunc if the text line the keyword originated from can be used
+-- conditionfunc( lambda )      | Function |      Return true to allow the text line to be used
+LambdaAddConditionalKeyWord( keyword, conditionfunc )
+
 ```
 
 See lambdaplayers/autorun_includes/shared/lambda_textchatkeywords.lua
