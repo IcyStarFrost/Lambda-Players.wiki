@@ -28,11 +28,21 @@ Key Words are words that are replaced before a message is sent by a Lambda Playe
 - `/ping/`  |  This will be replaced by the current ping of the Lambda
 - `/keyent/`  |  This will be replaced by a key Entity's name.
 
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> /keyent/ should only be used in supported Text Types!
+
 - `/keyweapon/`  |  This will be replaced by a key Entity's weapon name. This can only be used in text types that support /keyent/
 - `/weapon/`  |  This will be replaced by the Lambda's current weapon name
+- `/birthdayply/`  |  This will be replaced by a player's name if its currently their birthday
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> /birthdayply/ should only be used with Condition Key word |birthday|
+ 
 
 ## Conditional Key Words
 Conditional Key words are words that will test if certain conditions are met and will allow a text line that has the key words to be used. For example, Conditional Key Word |highping| will only let a text line that has it be used if the Lambda has high ping.
+
+`Text Line Example, |highping|I would of won if it wasn't for my /ping/ ping!`
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > Conditional Key words can be put anywhere in a text line and it will always be removed from the Text Line. It is recommended you add conditional key words at the start of your Text Line so you can easily see if the Text Line is Conditional 
@@ -57,3 +67,6 @@ Conditional Key words are words that will test if certain conditions are met and
 - `|thanksgiving|`  |  Text Lines with this Key Word can only be used if it is currently Thanksgiving
 - `|4thjuly|`  |  Text Lines with this Key Word can only be used if it is currently the 4th of July
 - `|easter|`  |  Text Lines with this Key Word can only be used if it is currently Easter
+- `|birthday|`  |  Text Lines with this Key Word can only be used if it is currently someone's birthday
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> |birthday| should be used with key word /birthdayply/ for best results
