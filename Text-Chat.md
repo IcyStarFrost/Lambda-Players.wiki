@@ -45,3 +45,7 @@ Conditional Key words are words that will test if certain conditions are met and
 - `|alone|`  |  Text Lines with this Key Word can only be used if there is no one near the Lambda within 2000 Source units
 - `|quietserver|`  |  Text Lines with this Key Word can only be used if there are less than 6 players/Lambdas in the server
 - `|activeserver|`  |  Text Lines with this Key Word can only be used if there are more than 15 players/Lambdas in the server
+- `|keyentishost|`  |  Text Lines with this Key Word can only be used if /keyent/ is the host of the server.
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> |keyentishost| must be used where ever /keyent/ is supported or it won't work as intended!
