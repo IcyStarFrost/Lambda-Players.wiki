@@ -208,6 +208,14 @@ Called when a Real Player stops talking in voice chat
 
 
 
+***
+### `LambdaOnDataUpdate`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when Lambda's data has been updated via console command
+
+
+
 ## Lambda Player Addon Hooks
 
 *The hooks below can be used to add onto certain features of the lambdas*
