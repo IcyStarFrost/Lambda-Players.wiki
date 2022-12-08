@@ -450,3 +450,10 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 Called before a Lambda Player plays their footstep sound. Return true to block the default footstep sounds
 
 
+***
+### `LambdaOnRespawn( Entity lambda )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda player respawns
+
+
