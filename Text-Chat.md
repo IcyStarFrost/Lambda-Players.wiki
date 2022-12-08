@@ -35,5 +35,9 @@ Key Words are words that are replaced before a message is sent by a Lambda Playe
 ## Conditional Key Words
 Conditional Key words are words that will test if certain conditions are met and will allow a text line that has the key words to be used. For example, Conditional Key Word |highping| will only let a text line that has it be used if the Lambda has high ping.
 
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> Conditional Key words can be put anywhere in a text line and it will always be removed from the Text Line. It is recommended you add conditional key words at the start of your Text Line so you can easily see if the Text Line is Conditional 
+
+
 - `|highping|`  |  Text Lines with this Key Word can only be used if the Lambda has high ping ( More than 200 )
 - `|crowded|`  |  Text Lines with this Key Word can only be used if there is more than 5 people near the Lambda
