@@ -10,8 +10,9 @@ The Friend System allows Lambdas to be able to be friends with each other and Re
 > Currently the addon is in a WIP state.
 
 
-https://github.com/IcyStarFrost/lambda-players-friendsystem
 ![image](https://user-images.githubusercontent.com/109770359/204051296-28272f86-513e-4283-acdf-5a121152fd88.png)
+
+https://github.com/IcyStarFrost/lambda-players-friendsystem
 
 ***
 
@@ -21,7 +22,7 @@ This addon allows your Lambda Players to dance to anything that emits music!
 
 ![ezgif-5-4e58201bb5](https://user-images.githubusercontent.com/109770359/206311804-68c157ff-f4fe-4907-9a64-4485208ac120.gif)
 
-https://github.com/IcyStarFrost/lambda-musicdancing/tree/master
+https://github.com/IcyStarFrost/lambda-musicdancing
 
 ***
 
@@ -37,7 +38,7 @@ https://github.com/IcyStarFrost/lambda-sparta
 
 ## Conversation Module
 
-A addon for Lambda Players that allows Lambda Players to have conversations with other Lambdas and Real Players. One of the returning features from Zeta Players
+An addon for Lambda Players that allows Lambda Players to have conversations with other Lambdas and Real Players. One of the returning features from Zeta Players
 
 This conversation system unlike the Zeta's, can support more than Lambdas/Players in a conversation. This means conversations are no longer limited to 1 on 1
 
@@ -50,6 +51,6 @@ https://github.com/IcyStarFrost/lambda_conversation_module
 
 ## Disconnecting Module
 
-A addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players
+An addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players
 
-https://github.com/IcyStarFrost/lambda-disconnecting-module/tree/master
+https://github.com/IcyStarFrost/lambda-disconnecting-module
