@@ -59,7 +59,7 @@ Addons that add **onto** existing texttypes should have this filepath:
 <br>`ADDONNAME/materials/lambdaplayers/texttypes/( JSON formatted or newline formatted text lines .VMT files go here )`
 
 $\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
-You must have your files be renamed like `{Text Type}_{Unique Name}` For example, `idle_mycustomidlelines`. Since I put idle to the left of the underscore, those text lines will be added onto the existing lines in the idle text type. This is so you can prevent conflicts with other addons
+If you placed the text files in the filepath that adds onto another text type, you must have your files be renamed like `{Text Type}_{Unique Name}` For example, `idle_mycustomidlelines`. Since I put idle to the left of the underscore, those text lines will be added onto the existing lines in the idle text type. This is so you can prevent conflicts with other addons
 
 The reason why it's specific is so that they obey properly to either one of these
 
