@@ -43,3 +43,10 @@ This conversation system unlike the Zeta's, can support more than Lambdas/Player
 ## [Disconnecting Module](https://github.com/IcyStarFrost/lambda-disconnecting-module)
 
 An addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players
+
+
+## [Eye Tapper tool](https://github.com/IcyStarFrost/lambda-eyetapper/tree/master)
+
+A addon for Lambda Players that adds a tool that allows you to view what a Lambda sees in First Person or Third Person
+
+![ezgif-2-7115de4ab5](https://user-images.githubusercontent.com/109770359/208268454-449969a8-2089-4b99-b9ef-7120954ec81e.gif)
