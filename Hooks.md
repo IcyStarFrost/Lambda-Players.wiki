@@ -222,6 +222,24 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 Called when a Lambda picks up a entity such as picking up a medkit and healing or picking up a armor battery and gaining armor
 
 
+***
+### `LambdaOnSwitchWeapon( Entity lambda, Entity wepent, Table weapondata )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda switches to a new weapon
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> This isn't called when Lambdas switch to SWEPs. Use LambdaOnSwitchWeaponSWEP hook for that
+
+
+
+
+***
+### `LambdaOnSwitchWeaponSWEP( Entity lambda, Entity swep )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda switches to a new SWEP
+
 
 ## Lambda Player Addon Hooks
 
