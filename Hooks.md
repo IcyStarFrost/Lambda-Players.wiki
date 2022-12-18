@@ -215,6 +215,13 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 Called when Lambda's data has been updated via console command
 
 
+***
+### `LambdaOnPickupEnt`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda picks up a entity such as picking up a medkit and healing or picking up a armor battery and gaining armor
+
+
 
 ## Lambda Player Addon Hooks
 
