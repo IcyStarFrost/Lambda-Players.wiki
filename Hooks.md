@@ -215,6 +215,21 @@ $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 Called when Lambda's data has been updated via console command
 
 
+***
+### `LambdaOnToolUse( Entity lambda, String toolname )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda is about to use a tool gun tool. Return true to block the tool from being used
+
+
+
+***
+### `LambdaOnUseBuildFunction( Entity lambda, String buildfuncname )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda is about to use a building function such as spawning a prop. Return true to block the function from being used
+
+
 ## Lambda Player Addon Hooks
 
 *The hooks below can be used to add onto certain features of the lambdas*
