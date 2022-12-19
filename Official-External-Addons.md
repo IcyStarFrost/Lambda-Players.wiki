@@ -16,9 +16,13 @@ The Friend System allows Lambdas to be able to be friends with each other and Re
 
 ## [Music Dancing](https://github.com/IcyStarFrost/lambda-musicdancing)
 
-This addon allows your Lambda Players to dance to anything that emits music!
+This addon allows your Lambda Players to dance to anything that emits music! As a bonus, this addon brings back the Music Box from Zeta Players that will allow you to play your music in-game for Lambdas to dance to!
 
 ![ezgif-5-4e58201bb5](https://user-images.githubusercontent.com/109770359/206311804-68c157ff-f4fe-4907-9a64-4485208ac120.gif)
+
+*Music Box*
+
+![ezgif-2-7115de4ab5](https://user-images.githubusercontent.com/109770359/208524536-7cf2bbdc-77da-40a2-aaf3-6e976dabc73a.gif)
 
 ***
 
