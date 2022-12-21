@@ -48,6 +48,7 @@ This conversation system unlike the Zeta's, can support more than Lambdas/Player
 
 An addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players
 
+***
 
 ## [Eye Tapper tool](https://github.com/IcyStarFrost/lambda-eyetapper/tree/master)
 
