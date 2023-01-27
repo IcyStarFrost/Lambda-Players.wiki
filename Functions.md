@@ -77,10 +77,7 @@ See `lambdaplayers/autorun_includes/shared/d_consolecommands.lua`
 
 **
 ## Lambda Universal Actions ( AddUActionToLambdaUA )
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
-
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> Even though this is a Server-Side function, this exists on Client-Side but won't do anything
+$\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
 
 Universal actions are functions that are randomly called during run time.
 This means Lambda players could randomly change weapons or randomly look at something and ect
@@ -95,4 +92,49 @@ The function you provide first arg will be a Lambda Player who used your Univers
 
 See `lambdaplayers/autorun_includes/shared/lambda_universalactions.lua`
 
+**
+## Custom Profile Panel Settings ( LambdaCreateProfileSetting )
+$\color{orange}\textsf{\normalsize Client-Side / Shared}$
+
+This function will allow you to add custom settings to the Profile Panel. This means you can add custom variables to be saved/edited on Lambda Profiles.
+
+For example from the [Friend System](https://github.com/IcyStarFrost/lambda-players-friendsystem) addon, you can set a permanent friend or more 
+
+```
+LambdaCreateProfileSetting( panelclass, variablename, category, callback )
+
+panelclass  | String |  The classname of the panel you want added to the profile panel. Current Value supported panels are below
+
+-- Supported Panels
+DTextEntry
+DCheckBox
+DNumSlider
+DColorMixer
+DComboBox
+--
+
+variablename  | String |  The variable name that will be applied to the Lambda. For example, inputting "testvar" will add a variable on the Lambda with the name testvar which can accessed by .testvar on the Lambda Entity
+category  | String |  The panel category to put your setting in. You can place settings in the same category and they will be added onto each other
+callback( createdpanel, parentpanel )  | Function |  The function that will be called when the panel is created. First arg is the panel created by panelclass. Second arg is the category panel
+
+```
+
+See the [Friend System](https://github.com/IcyStarFrost/lambda-players-friendsystem) addon code for a example on using this function
+
+**
+## Entity Picking Up
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+*Pickup functions are the functions called when a Lambda Player wants to "pickup" a entity. For example, healing with a medkit and gaining armor by armor battery* 
+
+This function will allow you to specify a function to be called for a specific entity class when a Lambda Player "picks up" said specified entity class.
+
+```
+LambdaPlayers_AddItemPickup( class, func )
+
+class | string | The entity class to associate the function with
+func( Entity lambda, Entity pickedupent ) | function | The function to be called when the entity is "picked up" by a Lambda Player
+```
+
+See `lambdaplayers/autorun_includes/server/globals.lua`
 
