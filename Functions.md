@@ -16,7 +16,8 @@ Here's a example:
 ## Lambda ConVars
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
-This hook allows you to create convars using Lambda's  `CreateLambdaConvar()` and `CreateLambdaColorConvar()` function.
+These functions allow you to create convars using Lambda's Convar function. This will automatically create a setting in the Spawn Menu where ever you specify
+
 
 ```
 CreateLambdaConvar( name, val, shouldsave, isclient, userinfo, desc, min, max, settingstbl )
@@ -31,16 +32,20 @@ min | Number | The minimum number the Convar can go
 max | Number | The maximum number the Convar can go
 settingstbl | Table | The table to build settings with
 
+
 CreateLambdaColorConvar( name, defaultcolor, isclient, userinfo, desc, settingstbl )
 
 defaultcolor | Color | The default Color
+This generally has the same args as CreateLambdaConvar()
 
 -- Possible settingstbl variables --
+These are variables you will have to use in the settingstbl Table. This will build the spawn menu settings
 
 type | String | Must be one of the following: Slider, Bool, Text, Combo. For Colors, you must use CreateLambdaColorConvar()
 name | String | Pretty name
-decimals | Number | Slider only! How much decimals the slider should have
 category | String | The Lambda Settings category to place the convar into. Will create one if one doesn't exist already
+
+decimals | Number | Slider only! How much decimals the slider should have
 options | Table | Combo only! A table with its keys being the text and values being the data
 
 ```
