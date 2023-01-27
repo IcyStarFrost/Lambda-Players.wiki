@@ -25,7 +25,7 @@ CreateLambdaConvar( name, val, shouldsave, isclient, userinfo, desc, min, max, s
 name | String | The name of the Convar
 val | String | The default value of the Convar
 shouldsave | Bool | If the Convar should save
-isclient | Bool | If the Convar should be client-side
+isclient | Bool | If the Convar should be client-side only
 userinfo | Bool | If the server can access the client-side Convar
 desc | String | The description of the Convar
 min | Number | The minimum number the Convar can go
@@ -51,4 +51,27 @@ options | Table | Combo only! A table with its keys being the text and values be
 ```
 
 See lambdaplayers/autorun_includes/shared/convars.lua
+
+**
+## Lambda Console Commands
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+This function will allow you to create Console Commands using Lambda's Console Command Function. This will automatically create a setting in the Spawn Menu where ever you specify
+```
+CreateLambdaConsoleCommand( name, func, isclient, helptext, settingstbl )
+
+name | string | The Console Command name
+func | function | The function that will be called See https://wiki.facepunch.com/gmod/concommand.Add for function args
+isclient | bool | If the Console Command should be Client-Side only
+helptext | string | The description of the Console Command
+settingstbl | Table | The table to build settings with
+
+-- Possible settingstbl variables --
+These are variables you will have to use in the settingstbl Table. This will build the spawn menu settings
+
+name | String | Pretty name
+category | String | The Lambda Settings category to place the convar into. Will create one if one doesn't exist already
+```
+
+See lambdaplayers/autorun_includes/shared/d_consolecommands.lua
 
