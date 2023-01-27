@@ -52,7 +52,7 @@ options | Table | Combo only! A table with its keys being the text and values be
 
 See `lambdaplayers/autorun_includes/shared/convars.lua`
 
-**
+***
 ## Lambda Console Commands
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
@@ -75,8 +75,8 @@ category | String | The Lambda Settings category to place the convar into. Will 
 
 See `lambdaplayers/autorun_includes/shared/d_consolecommands.lua`
 
-**
-## Lambda Universal Actions ( AddUActionToLambdaUA )
+***
+## Lambda Universal Actions
 $\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
 
 Universal actions are functions that are randomly called during run time.
@@ -92,8 +92,8 @@ The function you provide first arg will be a Lambda Player who used your Univers
 
 See `lambdaplayers/autorun_includes/shared/lambda_universalactions.lua`
 
-**
-## Custom Profile Panel Settings ( LambdaCreateProfileSetting )
+***
+## Custom Profile Panel Settings
 $\color{orange}\textsf{\normalsize Client-Side / Shared}$
 
 This function will allow you to add custom settings to the Profile Panel. This means you can add custom variables to be saved/edited on Lambda Profiles.
@@ -121,7 +121,7 @@ callback( createdpanel, parentpanel )  | Function |  The function that will be c
 
 See the [Friend System](https://github.com/IcyStarFrost/lambda-players-friendsystem) addon code for a example on using this function
 
-**
+***
 ## Entity Picking Up
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
@@ -138,7 +138,7 @@ func( Entity lambda, Entity pickedupent ) | function | The function to be called
 
 See `lambdaplayers/autorun_includes/server/globals.lua`
 
-**
+***
 ## Custom Voice Types
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
@@ -155,7 +155,7 @@ LambdaRegisterVoiceType( voicetypename, defaultpath, voicetypedescription )
 
 See `lambdaplayers/autorun_includes/shared/c_registervoicetypes.lua`
 
-**
+***
 ## Registering SWEPS
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
@@ -171,12 +171,13 @@ LambdaRegisterSWEP( classorbase, origin, islethal, handlefunction )
 -- origin | string | Where the weapons come from. Example, Half Life: 2
 -- islethal | string | if the weapon is lethal
 -- handlefunction | function | The function used to setup Combat data for Lambda
-``
+```
+
 Please See `lambdaplayers/autorun_includes/shared/lambda_swepsupporting.lua` for examples on using this function 
 
 
 
-**
+***
 ## Custom Text Chat Key Words
 $\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
 
@@ -192,3 +193,84 @@ LambdaAddTextChatKeyWord( keyword, replacefunction )
 ```
 
 Conditional Key words are words that will test if certain conditions are met and will allow a text line that has the key words to be used. For example, Conditional Key Word |highping| will only let a text line that has it be used if the Lambda has high ping.
+
+```
+LambdaAddConditionalKeyWord( keyword, conditionfunc )
+
+-- keyword | string | The word that will be detected and replaced
+-- conditionfunc ( Entity lambda ) | function | Return true to allow the text line to be used. The first arg is the Lambda Player who is using the key word
+```
+
+See `lambdaplayers/autorun_includes/shared/lambda_textchatkeywords.lua`
+
+***
+## Custom Lambda Tool Gun Tools
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+This function will allow you to add custom tools that Lambda Player's can use with their tool gun. Best combined with Entity Limits if the tool creates entities.
+
+```
+AddToolFunctionToLambdaTools( toolname, func )
+
+toolname | string | The name of the tool. Example, Light. This must have no spaces!
+func( Entity lambda, Entity targetent ) | function | The function that will be called when a Lambda Player wants to use this tool. First arg is the Lambda using this tool. Second arg is the entity the Lambda wants to use the tool on this is completely optional.
+```
+
+Please See `lambdaplayers/autorun_includes/shared/lambda_toolguntools.lua` for examples
+
+
+***
+## Custom Entity Limits
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+*Entity limits can help limit a certain type of entity or range of entities. This should be used in conjunction with Tool gun tools that spawn entities or Build functions that spawn untracked entities*
+
+This function will allow you to add custom Entity Limits to Lambda Players. This can allow you to limit whatever custom entity you want. See `lambdaplayers/lambda/sv_entitylimits.lua` for adding to the limit and checking the limit
+
+```
+CreateLambdaEntLimit( name, default, max )
+
+name | string | The name of this limit. This must have no spaces!
+default | number | The default number this limit should be at
+max | number | The highest this limit can be set at
+```
+
+See `lambdaplayers/autorun_includes/shared/lambda_entitylimits.lua`
+
+***
+## Custom Build Functions
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+*Build functions are functions that are called when a lambda player wants to build/spawn something. For example, prop spawning is used by this*
+
+Best combined with Entity Limits if the build function creates entities.
+
+```
+AddBuildFunctionToLambdaBuildingFunctions( spawnname, settingname, desc, func )
+
+spawnname | string | The name of this spawn function. This must have no spaces!
+settingname | string | The name to show in the settings. Example, Allow Prop Spawning
+desc | string | The description of this build function
+func( Entity lambda ) | function | The function that will be called when a Lambda Player uses this build function. First arg is the Lambda that used this build function
+
+```
+
+See `lambdaplayers/autorun_includes/shared/lambda_x_buildingfunctions.lua`
+
+
+***
+## Custom Personalities
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+*"Personalities" are functions that have chances ordered from highest to lowest applied to them. When a Lambda Player is in the idle state, each chance will be tested and if it succeeds, the function will run. Personalities are responsible for the decisions on building stuff or fighting*
+
+I hope you got that because that's pretty much what personalities are for Lambda
+
+```
+LambdaCreatePersonalityType( personalityname, func )
+
+personalityname | string | The name of this personality. This must have no spaces!
+func( Entity lambda ) | function | The function that will be called if this personality's chance succeeds a test. First arg is the Lambda who had this personality run
+```
+
+See `lambdaplayers/autorun_includes/shared/lambda_personalityfuncs.lua`
