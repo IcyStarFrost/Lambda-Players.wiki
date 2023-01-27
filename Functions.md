@@ -9,3 +9,41 @@ You must have this file path in your external addon if you wish to be able to us
 
 Here's a example: 
 ![image](https://user-images.githubusercontent.com/109770359/215017224-be19cd50-c6a9-4ff8-ac99-e86b015e7e0d.png)
+
+# Global Functions
+
+
+### Lambda ConVars
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+This hook allows you to create convars using Lambda's  `CreateLambdaConvar()` and `CreateLambdaColorConvar()` function.
+
+```
+CreateLambdaConvar( name, val, shouldsave, isclient, userinfo, desc, min, max, settingstbl )
+
+name | String | The name of the Convar
+val | String | The default value of the Convar
+shouldsave | Bool | If the Convar should save
+isclient | Bool | If the Convar should be client-side
+userinfo | Bool | If the server can access the client-side Convar
+desc | String | The description of the Convar
+min | Number | The minimum number the Convar can go
+max | Number | The maximum number the Convar can go
+settingstbl | Table | The table to build settings with
+
+CreateLambdaColorConvar( name, defaultcolor, isclient, userinfo, desc, settingstbl )
+
+defaultcolor | Color | The default Color
+
+-- Possible settingstbl variables --
+
+type | String | Must be one of the following: Slider, Bool, Text, Combo. For Colors, you must use CreateLambdaColorConvar()
+name | String | Pretty name
+decimals | Number | Slider only! How much decimals the slider should have
+category | String | The Lambda Settings category to place the convar into. Will create one if one doesn't exist already
+options | Table | Combo only! A table with its keys being the text and values being the data
+
+```
+
+See lambdaplayers/autorun_includes/shared/convars.lua
+
