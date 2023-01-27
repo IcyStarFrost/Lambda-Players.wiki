@@ -75,3 +75,7 @@ category | String | The Lambda Settings category to place the convar into. Will 
 
 See lambdaplayers/autorun_includes/shared/d_consolecommands.lua
 
+**
+## Lambda Universal Actions
+
+
