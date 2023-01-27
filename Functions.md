@@ -174,6 +174,8 @@ LambdaRegisterSWEP( classorbase, origin, islethal, handlefunction )
 ``
 Please See `lambdaplayers/autorun_includes/shared/lambda_swepsupporting.lua` for examples on using this function 
 
+
+
 **
 ## Custom Text Chat Key Words
 $\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
@@ -188,7 +190,5 @@ LambdaAddTextChatKeyWord( keyword, replacefunction )
 -- keyword | string | The word that will be detected and replaced
 -- replacefunction( Entity lambda ) | function | Return a string in the function to replace the keyword with. The first arg is the Lambda Player who is using the key word
 ```
-
-**
 
 Conditional Key words are words that will test if certain conditions are met and will allow a text line that has the key words to be used. For example, Conditional Key Word |highping| will only let a text line that has it be used if the Lambda has high ping.
