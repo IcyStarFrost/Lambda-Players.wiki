@@ -138,3 +138,57 @@ func( Entity lambda, Entity pickedupent ) | function | The function to be called
 
 See `lambdaplayers/autorun_includes/server/globals.lua`
 
+**
+## Custom Voice Types
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+This function will allow you to register custom Voice Types which can be used with Lambda's Entity Method `:GetVoiceLine( voicetype )`
+
+```
+LambdaRegisterVoiceType( voicetypename, defaultpath, voicetypedescription )
+
+-- voicetypename | string | The name of the voice type. Should be lowercare letters only and no spaces
+-- defaultpath | string | The default directory relative to the "sound" folder for this voice type. Example, lambdaplayers/vo/taunt
+-- voicetypedescription | string | The description of when this voice type is typically used
+
+```
+
+See `lambdaplayers/autorun_includes/shared/c_registervoicetypes.lua`
+
+**
+## Registering SWEPS
+$\color{white}\textsf{\normalsize Must be Shared!}$
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> SWEP supporting and Fake IsPlayer may be deprecated in the future
+
+This function allows you to register a specific swep for the Lambdas to use. A weapon base can also be inputted and it will register all weapons using said weapon base
+
+```
+LambdaRegisterSWEP( classorbase, origin, islethal, handlefunction )
+
+-- classorbase | string | The weapon class name or base name to register. Registering a base will include every weapon that derives from the base
+-- origin | string | Where the weapons come from. Example, Half Life: 2
+-- islethal | string | if the weapon is lethal
+-- handlefunction | function | The function used to setup Combat data for Lambda
+``
+Please See `lambdaplayers/autorun_includes/shared/lambda_swepsupporting.lua` for examples on using this function 
+
+**
+## Custom Text Chat Key Words
+$\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
+
+There are two different types of key words so let's go over each one.
+
+Key Words are words that are replaced before a message is sent by a Lambda Player. For example, Key Word /rndply/ will be replaced with the name of a random Real Player or Lambda Player.
+
+```
+LambdaAddTextChatKeyWord( keyword, replacefunction )
+
+-- keyword | string | The word that will be detected and replaced
+-- replacefunction( Entity lambda ) | function | Return a string in the function to replace the keyword with. The first arg is the Lambda Player who is using the key word
+```
+
+**
+
+Conditional Key words are words that will test if certain conditions are met and will allow a text line that has the key words to be used. For example, Conditional Key Word |highping| will only let a text line that has it be used if the Lambda has high ping.
