@@ -13,7 +13,7 @@ Here's a example:
 # Global Functions
 
 
-### Lambda ConVars
+## Lambda ConVars
 $\color{white}\textsf{\normalsize Must be Shared!}$
 
 This hook allows you to create convars using Lambda's  `CreateLambdaConvar()` and `CreateLambdaColorConvar()` function.
