@@ -50,7 +50,7 @@ options | Table | Combo only! A table with its keys being the text and values be
 
 ```
 
-See lambdaplayers/autorun_includes/shared/convars.lua
+See `lambdaplayers/autorun_includes/shared/convars.lua`
 
 **
 ## Lambda Console Commands
@@ -73,9 +73,26 @@ name | String | Pretty name
 category | String | The Lambda Settings category to place the convar into. Will create one if one doesn't exist already
 ```
 
-See lambdaplayers/autorun_includes/shared/d_consolecommands.lua
+See `lambdaplayers/autorun_includes/shared/d_consolecommands.lua`
 
 **
-## Lambda Universal Actions
+## Lambda Universal Actions ( AddUActionToLambdaUA )
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> Even though this is a Server-Side function, this exists on Client-Side but won't do anything
+
+Universal actions are functions that are randomly called during run time.
+This means Lambda players could randomly change weapons or randomly look at something and ect
+
+This function will allow you to add Universal Actions to Lambda's list of UActions.
+
+```
+AddUActionToLambdaUA( func( Entity lambda ) )
+
+The function you provide first arg will be a Lambda Player who used your Universal Action
+```
+
+See `lambdaplayers/autorun_includes/shared/lambda_universalactions.lua`
 
 
