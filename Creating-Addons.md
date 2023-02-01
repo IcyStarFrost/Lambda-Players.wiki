@@ -25,10 +25,10 @@ Addons that add custom names should have the following file path:
 
 ### Custom Voice lines
 Addons that add voice lines should have the following file path:
-<br>`ADDONNAME/sound/lambdaplayers/vo/custom/(possible folders are, death, taunt, idle, kill, laugh)/( Any sound files here.)`
+<br>`ADDONNAME/sound/lambdaplayers/vo/custom/(possible folders are: death, taunt, idle, kill, laugh, assist, witness, panic, fall)/( Any sound files here.)`
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> It is preferable to use MP3 for storage and size reasons.
+> It is preferable to use MP3 format instead of WAV format for storage and size reasons. WAV takes more size than .MP3 does.
 
 
 
@@ -40,7 +40,7 @@ Addons that add Voice Profiles should have the following file path:
 
 <br>Example of a Voice Profile
 
-![image](https://user-images.githubusercontent.com/109770359/201493628-63bc45f0-492a-442c-b9f1-8217d45885c4.png)
+![image](https://user-images.githubusercontent.com/82725572/216131430-4efbef82-3247-4df5-96f2-1666e5afce05.png)
 
 
 ***
