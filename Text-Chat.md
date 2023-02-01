@@ -17,6 +17,7 @@ What are Text Types? Text Types are the type of text that will be used in a cert
 ## Key Words
 Key Words are words that are replaced before a message is sent by a Lambda Player. For example, Key Word `/rndply/` will be replaced with the name of a random Real Player or Lambda Player.
 
+- `/rndmap/`  |  This will be replaced by a random gm_ map
 - `/rndply/`  |  This will be replaced by a random Player's or Lambda's name
 - `/map/`  |  This will be replaced by the current map
 - `/self/` | This will be replaced by the Lambda who sent the message name
