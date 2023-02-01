@@ -11,6 +11,7 @@ What are Text Types? Text Types are the type of text that will be used in a cert
 - `death`  |  These are Text Lines that are used when a Lambda Player dies by anything this is not a player or Lambda | Key Word `/keyent/` can be used here
 - `kill`  |  These are Text Lines that are used when a Lambda Player kills a Lambda or a Real Player | Key Word `/keyent/` can be used here
 - `response`  |  These are Text Lines that are used when a Lambda Player responds to a Real Player's message or a Lambda's Message | Key Word `/keyent/` can be used here
+- `witness`  |  These are Text Lines that are used when a Lambda Player witnesses another player or lambda die. | Key Word `/keyent/` can be used here
 
 ***
 
