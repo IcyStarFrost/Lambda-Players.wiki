@@ -81,6 +81,7 @@ death | Voice lines that are used when the Lambda Player is killed
 kill | Voice lines that are used when the Lambda Player kills someone
 taunt | Voice lines that are used when a Lambda Player is about to attack someone
 laugh | Voice lines that are used when a Lambda Player laughs at someone
+witness | Voice lines that are used when a Lambda Player witnesses someone die
 ```
 
 <br>Example of a Voice Profile
