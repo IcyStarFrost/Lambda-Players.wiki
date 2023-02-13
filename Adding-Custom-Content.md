@@ -76,6 +76,9 @@ Voice Profiles can be added by creating folders in either of the following folde
 
 Inside your Custom Voice Profile, you can add the following folders relating to a Voice Type
 ```
+assist | Voice lines that are used when a different entity kills a Lambda's enemy
+fall | Voice lines that are used when a Lambda is falling from a high height
+panic | Voice lines that are used when a Lambda "panics"
 idle | Voice lines that are used randomly
 death | Voice lines that are used when the Lambda Player is killed
 kill | Voice lines that are used when the Lambda Player kills someone
