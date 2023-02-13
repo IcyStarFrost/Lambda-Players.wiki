@@ -10,6 +10,12 @@ You must go into Utilities and click `Update Lambda Data` after any changes rela
 ***
 
 ## Profile Pictures
+
+Profile Pictures can be seen via the default Garry's Mod Scoreboard or Voice Chat Popups
+
+![image](https://user-images.githubusercontent.com/109770359/218589161-01cc8e0e-9153-4fa3-8d88-b09843b65bc5.png)
+
+
 Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures`
 <br>or
@@ -30,6 +36,10 @@ Sora
 Breen
 ```
 
+> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> **Due to a issue with JSON to Table conversion in GLua, you can only have a total of 15,000 names! Issues may occur if you go above that limit**
+
+
 Files you want to import should go in:
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
 
@@ -41,6 +51,8 @@ Files you want to import should go in:
 > Remember to Update Lambda Data or newly added names wont be registered.
 
 ## Custom Voice lines
+You can add custom voice lines that will be collectively used amongst every Lambda that doesn't have a Voice Profile
+
 Custom Voice lines can be used by creating folders containing specific voices in either of these folders;
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound`
 <br>or
@@ -50,31 +62,36 @@ You can then define which directory to use relative to the "sound" folder.
 
 For example, if your idle voices lines are located in
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\somefolder\vo\(sounds files here)`
-<br>You would input `somefolder/vo` in the Idle Directory path. 
+<br>You would input `somefolder/vo` in the Idle Directory path. You can find all the Voice Type Directory Settings in Voice Options  
+
+![image](https://user-images.githubusercontent.com/109770359/218590622-073b6413-eead-4edb-b2a7-fc8544c539ed.png)
 
 
-<br>Exemple of taunt directory being in `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound\lambdaplayers\vo\taunt`
+
+
+<br>Example of taunt directory being in `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound\lambdaplayers\vo\taunt`
 
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1040465456131231754/image.png)
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > Any folders inside the directory will also be included so take advantage of this for better organization of your sound files.
 
-See Voice Profiles to see a explanation of each voice line type.
-
-
+See the Voice Profile section to learn about what each voice type is used for. Note that this will not include any module's voice types. You will have to refer the module's description
 
 ***
 
 ## Voice Profiles
 Similar to Voice Packs for Zeta Players, Voice Profiles is a pack of voice lines that a individual Lambda can use. Think of it as a way of making specific voices instead of a massive mix of random voicelines. Unlike Custom Voice Lines, Voice Profiles will not be added to the list of Voice Lines. 
 
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> Lambda Players have backwards compatibility for Zeta Voice Packs. This means you can install Zeta VPs on the workshop and be able to use them for Lambda Players
+
 Voice Profiles can be added by creating folders in either of the following folders;
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\lambdaplayers\voiceprofiles\( Names of the Voice Profiles )`
 <br>or
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound\lambdaplayers\voiceprofiles\( Names of the Voice Profiles )`
 
-Inside your Custom Voice Profile, you can add the following folders relating to a Voice Type
+Inside your Custom Voice Profile, you can add the following folders relating to a Voice Type. This includes any module's Voice Types
 ```
 assist | Voice lines that are used when a different entity kills a Lambda's enemy
 fall | Voice lines that are used when a Lambda is falling from a high height
@@ -92,10 +109,20 @@ witness | Voice lines that are used when a Lambda Player witnesses someone die
 ![image](https://user-images.githubusercontent.com/109770359/201493628-63bc45f0-492a-442c-b9f1-8217d45885c4.png)
 
 
-<br>To use Voice Profiles in-game, either turn up the Voice Profile Use Chance or manually select a Voice Profile.
+<br>There are a few ways to make use of Voice Profiles.
+* Turn up Voice Profile Chance in `Lambda Server Settings.` This will be the chance a Lambda Player will spawn with a random Voice Profile
 
 ![image](https://user-images.githubusercontent.com/109770359/201493491-ee075918-1639-4308-a742-ca11a90011b8.png)
+
+
+* Manually select a Voice Profile in `Lambda Player Settings`
+
 <br>![image](https://user-images.githubusercontent.com/109770359/201493494-82f78fee-f0c7-41df-a7a7-91b2642fbf3e.png)
+* Assign a Voice Profile to a Lambda Profile
+
+
+
+
 
 
 
