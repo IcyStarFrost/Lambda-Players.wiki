@@ -1,5 +1,5 @@
 ## Introduction
-Here you will learn how to add custom content to your Lambda Players.
+Here you can find sections about adding your own custom content to Lambda Players
 
 
 $\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
