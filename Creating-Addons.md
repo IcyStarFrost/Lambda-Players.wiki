@@ -73,6 +73,8 @@ The reason why it's specific is so that they obey properly to either one of thes
 Addons that add new weapons should have the following file path: 
 <br>`ADDONNAME/lua/lambdaplayers/lambda/weapons/( Any weapon .lua file )`
 
+[Learn how to create weapons here](https://github.com/IcyStarFrost/Lambda-Players/wiki/Coding-Side)
+
 
 ## Uploading Addon
 ### Using gmpublisher
