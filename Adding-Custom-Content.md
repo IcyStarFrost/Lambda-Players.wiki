@@ -225,11 +225,17 @@ For the last button, `Request Server Profiles` will send a request to the Server
 ***
 
 ## Sprays
-Sprays make a return from Zeta Players with minor changes to how they are loaded.
-<br>.VTFs, .PNGs, and .JPGs are put in this folder: 
-<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\sprays`.
+Sprays are images that Lambdas can place in-game like in Team Fortress 2.
 
-Remember you have to create the folders as they are not automatically created for you. 
+_Example of a Spray on a wall_
+
+![image](https://user-images.githubusercontent.com/109770359/218593493-0cf8f875-d02f-4623-9886-6a0a10370536.png)
+
+
+<br>To add sprays, place the following image files to the directory below: .VTFs, .PNGs, and .JPGs (DON'T CONFUSE .JPG with .JPEG! .JPEG WILL NOT WORK!)
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\sprays`
+
+You have to create the folders as they are not automatically created for you and can't be. 
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > You can add sub-folders in the `sprays` folder for better organization of your sprays.
@@ -250,17 +256,15 @@ In the Panels category, you will find the Text Panel
 
 Press the button and you'll see something like this
 
-![image](https://user-images.githubusercontent.com/109770359/205151439-3d2d5345-9814-4b1d-8c71-f02b9efb9d5a.png)
-
+![image](https://user-images.githubusercontent.com/109770359/218594140-b7b63c03-0879-4de1-8ab1-2e4c7c6a6bc3.png)
 
 At the bottom of each Text Type you'll see a text box you can use to add text lines with. Simply just type in a line and press enter 
 
-![image](https://user-images.githubusercontent.com/109770359/205151716-1477db40-9795-4293-8d12-9e71c98f74da.png)
-
-
 That's literally it.
 
+You are able to import text lines as well when you press the import button. Just follow the instructions the import panel gives you.
 
+[To learn more about Text Types and others, visit the Text Chat page of this wiki](https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat)
 
 ***
 
