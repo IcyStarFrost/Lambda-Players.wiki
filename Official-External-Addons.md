@@ -2,6 +2,14 @@
 Here you can find official addons for Lambda Players 
 
 
+## [Seat Module](https://github.com/IcyStarFrost/lambda-seat-module)
+The Seat Module is essentially the _Vehicle System_ for Lambda Players however more advanced. The module will allow Lambdas to sit on the ground, on props, and drive prop_jeep vehicles and Simfphys 
+
+_Lambdas driving a simfphys vehicle_
+
+![image](https://user-images.githubusercontent.com/109770359/218598564-71a903ce-fe1c-46de-8c2b-1641f282f93b.png)
+
+
 ## [Friend System](https://github.com/IcyStarFrost/lambda-players-friendsystem)
 
 The Friend System allows Lambdas to be able to be friends with each other and Real Players. Here's a summary of the system
