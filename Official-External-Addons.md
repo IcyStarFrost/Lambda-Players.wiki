@@ -4,11 +4,13 @@ Here you can find official addons for Lambda Players
 
 ## [Friend System](https://github.com/IcyStarFrost/lambda-players-friendsystem)
 
-The Friend System allows Lambdas to be able to be friends with each other and Real Players.
+The Friend System allows Lambdas to be able to be friends with each other and Real Players. Here's a summary of the system
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> Currently the addon is in a WIP state.
-
+* Friends will not hurt each other
+* Friends will assist and defend each other
+* Friends will normally stay near each other
+* Friends can not hurt each other
+* The System adds a Permanent Friend option for the Profile Panel
 
 ![image](https://user-images.githubusercontent.com/109770359/204051296-28272f86-513e-4283-acdf-5a121152fd88.png)
 
@@ -46,7 +48,9 @@ This conversation system unlike the Zeta's, can support more than Lambdas/Player
 
 ## [Disconnecting Module](https://github.com/IcyStarFrost/lambda-disconnecting-module)
 
-An addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players
+An addon for Lambda Players that allows Lambda Players to disconnect from the game. One of the returning features from Zeta Players.
+
+This addon will also add Connect and Disconnect Text Types and lines for use
 
 ***
 
