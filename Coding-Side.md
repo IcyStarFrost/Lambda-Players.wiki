@@ -82,3 +82,17 @@ There we go and now after that I changed the rateoffire to 0.3 seconds and the w
 
 
 ## Module Creation
+Thanks to lambda's modular code you can expand upon Lambda Player's features or add new additions to Lambda Players. Making modules for lambda players is pretty simple so let us begin!
+
+All you really have to do for your addon/module is to have this file path: `ADDONNAME/lua/lambdaplayers/extaddon` 
+
+After that point you can add either of the 3 following folders: `server`, `shared`, `client`. Each folder is dedicated to a certain "realm" so pick whatever suits your needs. Typically you will be just using shared since most functions require that. Now you can place your lua files in whatever folder you created and your addon will now be able to access Lambda's functions. Visit here for documentation on Lambda's functions https://github.com/IcyStarFrost/Lambda-Players/wiki/Functions and visit here for Lambda's hooks https://github.com/IcyStarFrost/Lambda-Players/wiki/Hooks
+
+Here's a example: 
+
+![image](https://user-images.githubusercontent.com/109770359/215017224-be19cd50-c6a9-4ff8-ac99-e86b015e7e0d.png)
+
+Now it is up to you to start coding! If you will, have a look at the [Official Lambda Modules](https://github.com/IcyStarFrost/Lambda-Players/wiki/Official-External-Addons) source codes as the examples
+
+
+
