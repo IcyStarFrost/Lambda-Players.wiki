@@ -5,6 +5,12 @@ Here you will find every hook you can use with `hook.Add()` to extend upon any o
 ## Hooks
 
 ***
+### `LambdaShowNameDisplay( Entity lambda )`
+$\color{orange}\textsf{\normalsize Client-Side}$
+
+Called when the Local Player hovers over a Lambda to show their name display. Return false to prevent the default name display from rendering
+
+***
 ### `LambdaOnProfileApplied( Entity lambda, Table profileinfo )`
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
