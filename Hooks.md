@@ -248,3 +248,10 @@ Called when a Lambda switches to a new SWEP
 $\color{#03a9f4}\textsf{\normalsize Server-Side}$
 
 Called when a Lambda begins to attack someone
+
+
+***
+### `LambdaOnJump( Entity lambda )`
+$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+
+Called when a Lambda is attempting to jump. Return true to prevent Lambda from jumping
