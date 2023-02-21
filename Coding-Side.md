@@ -137,6 +137,9 @@ Now here's the last step. Go back to your weapon Lua File to the line that has y
 
 ![image](https://user-images.githubusercontent.com/109770359/220249779-5ec26c66-1509-4940-93da-d846525a2d53.png)
 
+And here is the result:
+
+![image](https://user-images.githubusercontent.com/109770359/220252776-0009e4e1-225a-4aa8-93e3-a8c247cfb48f.png)
 
 
 
