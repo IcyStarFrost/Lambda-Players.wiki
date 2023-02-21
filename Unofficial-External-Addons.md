@@ -30,3 +30,8 @@ This addon adds the ability for server admins to administrate Lambdas using the 
 Adds almost the entire arsenal of weapons from Half-Life 1 to be used by Lambdas. And most importanly, it doesn't require Half-Life: Source mounted to work properly!
 
 ![206245057-89cf85ab-864e-45ca-b4a3-cb1c4e381478](https://user-images.githubusercontent.com/87763830/206716551-a3cd67f4-2cd7-497e-bde3-d85d96508d4e.png)
+
+## [MWII Takedowns and Revive System Support](https://github.com/Emana202/Lambda-Players-MWII-Takedowns-Revive-System-Support)
+Adds a support for the [Modern Warfare II - Takedowns & Revive System](https://steamcommunity.com/sharedfiles/filedetails/?id=2919957168) addon to [Lambda Players](https://github.com/IcyStarFrost/Lambda-Players). This allows Lambda Players to execute takedowns on their targets and also able to get downed after reaching zero health.
+
+https://user-images.githubusercontent.com/87763830/217358575-06fa36fd-4d5f-4854-a046-2f18a0e89c83.gif
