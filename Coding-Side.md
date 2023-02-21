@@ -96,7 +96,7 @@ Here's a example:
 
 Now it is up to you to start coding! If you will, have a look at the [Official Lambda Modules](https://github.com/IcyStarFrost/Lambda-Players/wiki/Official-External-Addons) source codes as the examples
 
-You may need to reload the addon to do the following:
+You may need to reload the addon using this console command `lambdaplayers_dev_reloadaddon` to do the following:
 * See new ConVars in the Lambda Player settings
 * Reload weapons/modules that won't be reloaded by [Lua Refresh](https://wiki.facepunch.com/gmod/Auto_Refresh#whatisautorefresh) for whatever reason. This can happen if you try to create new lua files in your addon while in-game
 * Whatever other reason a reload is required 
