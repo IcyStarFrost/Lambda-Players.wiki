@@ -40,3 +40,8 @@ Adds a support for the [Modern Warfare II - Takedowns & Revive System](https://s
 Adds Lambda Players support to the [BSMod Punch SWEP + Kick & KillMoves](https://steamcommunity.com/workshop/filedetails/?id=2106330193) addon by making Lambda Players able to execute killmoves on their targets and adding its SWEP to their equipment.
 
 ![lambda_bsmodpreview](https://user-images.githubusercontent.com/87763830/216778636-54ff4c55-d3e3-47d0-ae93-4876ebe40282.gif)
+
+## [L4D2 Weapon Pack](https://github.com/Emana202/Lambda-Players-L4D2-Weapon-Pack)
+Adds over 27 new weapons from Left 4 Dead 2 to choose for Lambda Players. Doesn't require Left 4 Dead 2 to be mounted.
+
+See addon description for weapon list
