@@ -80,6 +80,8 @@ Of course something is off. The weapon is too accurate. Why is that? Of course w
 
 There we go and now after that I changed the rateoffire to 0.3 seconds and the weapon now works just as I want it to. I show these mistakes as it's important to be able to troubleshoot why your weapon is causing errors or something isn't right. Normally I just copy and paste weapons so I don't really have to make these mistakes again but I wanted to make a weapon from scratch here to demonstrate to you on the process of making a weapon. I won't go over the callbacks since those are relatively simple as well and again I assume you have basic Glua knowledge. 
 
+Normally Gmod will automatically refresh your weapon lua file when you save it but in the event you don't see any changes just run this developer console command: `lambdaplayers_dev_reloadaddon`
+
 
 ## Module Creation
 Thanks to lambda's modular code you can expand upon Lambda Player's features or add new additions to Lambda Players. Making modules for lambda players is pretty simple so let us begin!
@@ -93,6 +95,11 @@ Here's a example:
 ![image](https://user-images.githubusercontent.com/109770359/215017224-be19cd50-c6a9-4ff8-ac99-e86b015e7e0d.png)
 
 Now it is up to you to start coding! If you will, have a look at the [Official Lambda Modules](https://github.com/IcyStarFrost/Lambda-Players/wiki/Official-External-Addons) source codes as the examples
+
+You may need to reload the addon to do the following:
+* See new ConVars in the Lambda Player settings
+* Reload weapons/modules that won't be reloaded by [Lua Refresh](https://wiki.facepunch.com/gmod/Auto_Refresh#whatisautorefresh) for whatever reason. This can happen if you try to create new lua files in your addon while in-game
+* Whatever other reason a reload is required 
 
 
 
