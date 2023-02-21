@@ -45,3 +45,9 @@ Adds Lambda Players support to the [BSMod Punch SWEP + Kick & KillMoves](https:/
 Adds over 27 new weapons from Left 4 Dead 2 to choose for Lambda Players. Doesn't require Left 4 Dead 2 to be mounted.
 
 See addon description for weapon list
+
+## [Counter-Strike: Source Weapon Pack](https://github.com/FluffiestFloof/lambda-players-css-weaponpack)
+Adds Counter-Strike: Source weapons, except the grenades, for the Lambda Players.
+The damage and spread values were inspired by the Zeta CSS weapons.
+
+See addon description for weapon list
