@@ -50,7 +50,7 @@ Now I will begin to make it be functional
 ![image](https://user-images.githubusercontent.com/109770359/203848306-545de309-42ef-4611-83e1-c7fa74502f02.png)
 
 
-It's that simple. If you forked Lambda Players and have the addon folder in the addons folder, you can just press `ctrl + s` in lambdaplayers-autorun.lua file to load any new changes to your weapons while in-game. run `spawnmenu_reload` incase your weapon doesn't show up in the spawnmenu.
+Normally Gmod will automatically refresh your weapon lua file when you save it but in the event you don't see any changes just run this developer console command: `lambdaplayers_dev_reloadaddon`.
 
 I am in-game now and I know it worked because I see this is Weapon Permissions
 
@@ -80,7 +80,71 @@ Of course something is off. The weapon is too accurate. Why is that? Of course w
 
 There we go and now after that I changed the rateoffire to 0.3 seconds and the weapon now works just as I want it to. I show these mistakes as it's important to be able to troubleshoot why your weapon is causing errors or something isn't right. Normally I just copy and paste weapons so I don't really have to make these mistakes again but I wanted to make a weapon from scratch here to demonstrate to you on the process of making a weapon. I won't go over the callbacks since those are relatively simple as well and again I assume you have basic Glua knowledge. 
 
-Normally Gmod will automatically refresh your weapon lua file when you save it but in the event you don't see any changes just run this developer console command: `lambdaplayers_dev_reloadaddon`
+### Adding a Kill Icon
+Applying a kill icon to your weapon is pretty simple. Just simply add `killicon = ""` to your weapon table. This is what the comment in holster.lua says about killicons: 
+
+`killicon        | String |      The file path to a material ( without the file extension ) to use as the kill icon for this weapon or the alias name of a existing kill icon, example weapon_ar2 is a existing kill icon`
+
+To break this down, you can provide a existing kill icon by providing the entity classname. Example, `prop_physics` this will show up as the toilet. Alternatively, you can provide a file path relative to the `materials` folder to a VMT file you will use as your kill icon. 
+
+To make a custom kill icon, you must know how to work with [VTFEdit](https://valvedev.info/tools/vtfedit/).
+
+Prepare your .png/.tng/.jpg file that will use as your kill icon and have VTFEdit ready as shown.
+
+![image](https://user-images.githubusercontent.com/109770359/220247786-9e4e6e7a-5387-4665-8ba7-f23ed5fc01bd.png)
+
+Next, drag and drop the image on VTFEdit
+
+![image](https://user-images.githubusercontent.com/109770359/220247864-ad200b93-ead2-42de-a5f4-42c8f26270c2.png)
+
+VTFEdit will open and will show you this
+
+![image](https://user-images.githubusercontent.com/109770359/220247911-4a4908e2-fc75-44ea-acfb-5934f7f0fdbc.png)
+
+Don't worry about this at all except make sure Resize is checked on. All you have to do now is Press OK
+
+You will now see your image in VTFEdit
+
+![image](https://user-images.githubusercontent.com/109770359/220248082-a3c687e9-6d96-48aa-b77b-45408378128e.png)
+
+What you need to do now is save the image so it can be turned into a VTF file. Head over to `File` and press `Save`
+
+![image](https://user-images.githubusercontent.com/109770359/220248201-4f462c31-f6ba-4ee7-8c69-c044c538de12.png)
+
+Save the file anywhere you want and congratulations you now have a VTF file. In the root of your addon, create a `materials` folder if you haven't already. It should look like this `ADDONNAME/materials`. Next, create any folder after that like `ADDONNAME/materials/ADDONNAMEkillicons` and simply place your VTF file in it. For this example I have this file path:
+
+![image](https://user-images.githubusercontent.com/109770359/220248650-83581731-0b57-4a45-991c-060d09db2a3f.png)
+
+Notice the .VMT file. This is the next step. Create a text file and rename it so it has .vmt at the end just like the example above. VMT files are simply text files so open the VMT file you created with notepad or whatever text editing software you have and copy this into it:
+
+```
+UnlitGeneric
+{
+	"$baseTexture" 		"PATHTOVTF"
+	"$vertexcolor" 		1
+	"$vertexalpha" 		1
+	"$nolod" 			1
+	"$additive"			1 // hldm style!
+}
+```
+
+After you have done that change the `PATHTOVTF` to a file path relative from the `materials` folder to your .VTF file. Do not include the file extension. 
+
+Example would be, `"$baseTexture" 		"lambdaplayers/killicons/baby"`. The VTF is named baby.vtf
+![image](https://user-images.githubusercontent.com/109770359/220249107-3cf29b08-fb19-416f-bec3-b7b7513d5cfa.png)
+
+Now here's the last step. Go back to your weapon Lua File to the line that has your `killicon = ""`. Within the "", place the file path relative to the `materials` folder to your VMT file. Do not include the file extension.
+
+![image](https://user-images.githubusercontent.com/109770359/220249779-5ec26c66-1509-4940-93da-d846525a2d53.png)
+
+
+
+
+
+
+
+
+
 
 
 ## Module Creation
