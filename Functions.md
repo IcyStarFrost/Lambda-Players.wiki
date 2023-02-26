@@ -146,27 +146,6 @@ LambdaRegisterVoiceType( voicetypename, defaultpath, voicetypedescription )
 
 See `lambdaplayers/autorun_includes/shared/c_registervoicetypes.lua`
 
-***
-## Registering SWEPS
-$\color{white}\textsf{\normalsize Must be Shared!}$
-
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> SWEP supporting and Fake IsPlayer may be deprecated in the future
-
-This function allows you to register a specific swep for the Lambdas to use. A weapon base can also be inputted and it will register all weapons using said weapon base
-
-```
-LambdaRegisterSWEP( classorbase, origin, islethal, handlefunction )
-
--- classorbase | string | The weapon class name or base name to register. Registering a base will include every weapon that derives from the base
--- origin | string | Where the weapons come from. Example, Half Life: 2
--- islethal | string | if the weapon is lethal
--- handlefunction | function | The function used to setup Combat data for Lambda
-```
-
-Please See `lambdaplayers/autorun_includes/shared/lambda_swepsupporting.lua` for examples on using this function 
-
-
 
 ***
 ## Custom Text Chat Key Words
