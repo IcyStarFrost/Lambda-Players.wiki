@@ -8,7 +8,7 @@ To start, go to the Panels category of Lambda's settings.
 
 Open the Birthday Panel and simply select your birthday's month and set the day then close the panel. 
 
-$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+$\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 Be sure to re-open the panel to check if the week day is correct due to number rounding
 
 ![image](https://user-images.githubusercontent.com/109770359/206351842-281f1a45-5e4e-4978-97d9-c8d5e3cf5005.png)
