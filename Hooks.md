@@ -6,13 +6,15 @@ Here you will find every hook you can use with `hook.Add()` to extend upon any o
 
 ***
 ### `LambdaShowNameDisplay( Entity lambda )`
-$\color{orange}\textsf{\normalsize Client-Side}$
+![client](https://user-images.githubusercontent.com/109770359/222978150-b767171a-9a9e-4b25-bc2f-f185a5f39d95.png)
+$\textsf{\normalsize Client-Side}$
 
 Called when the Local Player hovers over a Lambda to show their name display. Return false to prevent the default name display from rendering
 
 ***
 ### `LambdaOnProfileApplied( Entity lambda, Table profileinfo )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978161-9c94b691-d0d8-4773-b571-4f0ec1aef116.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Profile is applied onto a Lambda Player. 
 
@@ -22,13 +24,15 @@ See function `:ExportLambdaInfo()` for profileinfo table structure
 
 ***
 ### `LambdaPlayerSay( Entity lambda, String text, Bool teamOnly )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978168-9736ee81-f093-4564-a660-15dc646bb836.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Players sends a message in Text Chat. Return "" to block the message or return a non empty string to replace the text
 
 ***
 ### `LambdaGetDisplayColor( Entity lambda, Player ply )`
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222978437-1e47c10f-1c81-46e7-9631-76f10c4431bf.png)
+$\textsf{\normalsize Must be Shared!}$
 
 *ply is the Player we are getting the Color for*
 
@@ -37,21 +41,24 @@ Called when the addon wants to get the Display Color for a specific Lambda Playe
 
 ***
 ### `LambdaOnRealPlayerEndVoice( Player ply )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978224-b8444ade-c544-46e8-8958-d84a4d5beac7.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Real Player stops talking in voice chat
 
 
 ***
 ### `LambdaOnDataUpdate`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978223-76c68e96-1494-4eea-a9c3-6d8ab37ee8e7.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when Lambda's data has been updated via console command
 
 
 ***
 ### `LambdaOnToolUse( Entity lambda, String toolname )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978233-5cc29648-ac8e-4027-96fa-65cdfb450a7e.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda is about to use a tool gun tool. Return true to block the tool from being used
 
@@ -59,7 +66,8 @@ Called when a Lambda is about to use a tool gun tool. Return true to block the t
 
 ***
 ### `LambdaOnUseBuildFunction( Entity lambda, String buildfuncname )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978233-5cc29648-ac8e-4027-96fa-65cdfb450a7e.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda is about to use a building function such as spawning a prop. Return true to block the function from being used
 
@@ -70,21 +78,24 @@ Called when a Lambda is about to use a building function such as spawning a prop
 
 ***
 ### `LambdaOnKilled( Entity lambda, CTakeDamageInfo info  )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978236-6d3212f8-9be9-4237-9dbf-66bb36436fd2.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player is killed. This hook can be used to add onto the ENT:OnKilled() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnInjured( Entity lambda, CTakeDamageInfo info )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978239-76bce08b-a2c2-4312-a2ee-62baa6809892.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player takes damage. Return true to completely block damage.
 
 
 ***
 ### `LambdaOnOtherKilled( Entity lambda, Entity victim, CTakeDamageInfo info )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978252-49f54cb4-d2ba-418f-9cac-4f081f299d38.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when someone that is not the Lambda Player dies. This hook can be used to add onto the ENT:OnOtherKilled() hook each Lambda Player has
 
@@ -92,7 +103,8 @@ Called when someone that is not the Lambda Player dies. This hook can be used to
 
 ***
 ### `LambdaOnOtherInjured( Entity lambda, Entity victim, CTakeDamageInfo info, Bool tookdamage )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978256-53f848cc-2c75-4d5c-9caa-199c7579fabb.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when someone that is not the Lambda Player takes damage.
 
@@ -100,14 +112,16 @@ Called when someone that is not the Lambda Player takes damage.
 
 ***
 ### `LambdaOnThink( Entity lambda, Entity lambdaWeaponEntity )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
+![shared](https://user-images.githubusercontent.com/109770359/222978265-5ffc348a-9cea-44a9-aecc-0cbb80d6e801.png)
+$\textsf{\normalsize Server-Side and Client-Side}$
 
 Called when a Lambda's ENT:Think() hook runs. This hook can be used to add onto the ENT:Think() hook each Lambda Player has
 
 
 ***
 ### `LambdaOnInitialize( Entity lambda, Entity lambdaWeaponEntity )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
+![shared](https://user-images.githubusercontent.com/109770359/222978296-380156f0-2486-4ada-896c-426e90cd5b71.png)
+$\textsf{\normalsize Server-Side and Client-Side}$
 
 Called when a Lambda Player initializes. This hook can be used to add onto the ENT:Initialize() hook each Lambda Player has
 
@@ -115,7 +129,8 @@ Called when a Lambda Player initializes. This hook can be used to add onto the E
 
 ***
 ### `LambdaAIInitialize( Entity lambda )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978299-19ca070b-4337-4ef2-8e72-1e2654d11955.png)
+$\textsf{\normalsize Server-Side}$
 
 *This is called by the `ENT:RunBehaviour()` hook*
 
@@ -125,7 +140,8 @@ Called when a Lambda Player's AI Initializes and begins to run their states. Cal
 
 ***
 ### `LambdaOnStuck( Entity lambda, Number stucktimes )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978305-da3467d8-15f6-4176-bf15-7f87ce2d8624.png)
+$\textsf{\normalsize Server-Side}$
 
 *stucktimes is a variable that holds how many times the Lambda Player got stuck within the last 10 seconds + now*
 
@@ -134,36 +150,41 @@ Called when a Lambda Player gets stuck. This hook can be used to make a custom u
 
 ***
 ### `LambdaOnNoclip( Entity lambda, Bool DesiredState )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978316-12cc8fc6-8609-43e7-a8d2-7eaa7bfc0a14.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player wants to change their NoClip state. If DesiredState = true, the Lambda Player wants to noclip. If false, the Lambda Player wants to exit noclip. Return true to completely block the event
 
 
 ***
 ### `LambdaOnRemove( Entity lambda )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side\color{white} and \color{#dea909}Client-Side}$
+![shared](https://user-images.githubusercontent.com/109770359/222978331-60acfc55-4db0-49d3-9cfc-a3e9b1379941.png)
+$\textsf{\normalsize Server-Side and Client-Side}$
 
 Called when a Lambda Player is removed from the game.
 
 ***
 ### `LambdaCanTarget( Entity Lambda, Entity Target )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978335-e75d38f8-142a-4310-85a7-f1c2351b1946.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player wants to know if they can attack someone. Return true to make them not attack the target
 
 
 ***
 ### `LambdaCanSwitchWeapon( Entity lambda, String weaponclass, Table weapondata )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978344-4e6c92d8-5c85-4166-9c65-df718b1c6af2.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player wants to switch to a certain weapon. Return true to prevent them from switching to the provided weaponclass. 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > This is only called by `:SwitchToRandomWeapon()` and `:SwitchToLethalWeapon()`
 
 
 ***
 ### `LambdaOnBeginMove( Entity lambda, Vector goalposition, Bool isonnavmesh )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978354-8b81c670-0ab3-4567-b818-b9014b8ed51c.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player starts moving to a position
 
@@ -171,7 +192,8 @@ Called when a Lambda Player starts moving to a position
 
 ***
 ### `LambdaOnLandOnGround( Entity lambda, Entity ent )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978358-323df241-eb1a-4f57-b302-d378b7a53787.png)
+$\textsf{\normalsize Server-Side}$
 
 *ent is the entity we landed on*
 
@@ -180,7 +202,8 @@ Called when a Lambda Player lands on the ground
 
 ***
 ### `OnLeaveGround( Entity lambda, Entity ent )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978361-92a5a19d-9fc0-4462-9f8e-52655c62fb15.png)
+$\textsf{\normalsize Server-Side}$
 
 *ent is the entity the Lambda "jumped" from*
 
@@ -190,21 +213,24 @@ Called when a Lambda Player leaves the ground
 
 ***
 ### `LambdaPreRecreated( Entity lambda )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978366-0638f75d-1d16-4097-a79b-0ba893c8601b.png)
+$\textsf{\normalsize Server-Side}$
 
 Called before a Lambda Player is gonna be removed and recreated. Return true to prevent a copy of the lambda from spawning. Called before `LambdaPostRecreated`
 
 
 ***
 ### `LambdaPostRecreated( Entity newlambda )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978378-b8b7a1ad-ce00-489e-8c32-5cd95af3ad0c.png)
+$\textsf{\normalsize Server-Side}$
 
 Called after a Lambda Player is recreated. Called after `LambdaPreRecreated`
 
 
 ***
 ### `LambdaFootStep( Entity lambda, Vector steppos, Number mattype )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978382-92f1d406-a112-41e7-af13-5a012381e00d.png)
+$\textsf{\normalsize Server-Side}$
 
 *for mattype, see https://wiki.facepunch.com/gmod/Enums/MAT*
 
@@ -213,7 +239,8 @@ Called before a Lambda Player plays their footstep sound. Return true to block t
 
 ***
 ### `LambdaOnRespawn( Entity lambda )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978387-01a79470-b99a-4e72-9d4a-d9fc37cbfd3c.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda player respawns
 
@@ -221,29 +248,33 @@ Called when a Lambda player respawns
 
 ***
 ### `LambdaOnPickupEnt( Entity lambda, Entity pickupent )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978394-b5ec3e58-4748-457c-b194-96ed6f2bd548.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda picks up a entity such as picking up a medkit and healing or picking up a armor battery and gaining armor
 
 
 ***
 ### `LambdaOnSwitchWeapon( Entity lambda, Entity wepent, Table weapondata )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978408-b0bdf77a-7e2c-4152-a954-371689d090c2.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda switches to a new weapon
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > This isn't called when Lambdas switch to SWEPs. Use LambdaOnSwitchWeaponSWEP hook for that
 
 ***
 ### `LambdaOnAttackTarget( Entity lambda, Entity target)`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978414-4a4b94c7-5b2e-44ad-bc1a-bc454748e3ce.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda begins to attack someone
 
 
 ***
 ### `LambdaOnJump( Entity lambda )`
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222978420-7f284d0f-426e-445a-a022-f3904952fffd.png)
+$\textsf{\normalsize Server-Side}$
 
 Called when a Lambda is attempting to jump. Return true to prevent Lambda from jumping
