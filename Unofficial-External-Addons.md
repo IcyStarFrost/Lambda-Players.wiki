@@ -6,7 +6,7 @@ Here you can find some of unofficial external addons for Lambda Players.
 
 The team system allows Lambdas and real players to be assigned in various teams that can act aggressive to each other either on sight or if someone starts a fight with one of them.
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > Currently the addon is in a WIP state. More features may come soon...
 
 ![poster-22-12-09 19-46-10](https://user-images.githubusercontent.com/87763830/206716240-bd3fa0b7-3dc2-4bfb-bbea-258e4bb952c6.png)
@@ -17,7 +17,7 @@ The team system allows Lambdas and real players to be assigned in various teams 
 
 This addon adds the ability for server admins to administrate Lambdas using the scoreboard or chat commands.
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > This will not make Lambda Players able to administrate the server. This is for real players' usage only.
 
 ![scoreboardAdmin](https://user-images.githubusercontent.com/87763830/206714404-5b6b6380-ce42-4b2e-8590-ebed9ee500be.png)
