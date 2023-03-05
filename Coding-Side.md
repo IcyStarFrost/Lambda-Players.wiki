@@ -41,7 +41,7 @@ This is a pretty basic template to start with but anyways let's start changing v
 
 I have changed the classname to weaponizedtoolgun, added the toolgun model, made a custom origin on where the weapon came from, set the pretty name, set the holdtype to revolver, and mark the weapon as lethal.
 
-$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+$\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 `When making weapon classnames make sure you only use normal alphabet letters and numbers! DO NOT ADD SPACES IN CLASSNAMES OR ELSE YOU WILL RUN INTO ISSUES!`
 
 
