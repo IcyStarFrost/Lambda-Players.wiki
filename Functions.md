@@ -5,7 +5,10 @@ Here you will find documentation of all the functions you can use within your ad
 
 
 ## Lambda ConVars
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976716-0c339dd1-2f6a-436e-95ab-018a3969b27e.png)
+$\textsf{\normalsize Must be Shared!}$
+
+
 
 These functions allow you to create convars using Lambda's Convar function. This will automatically create a setting in the Spawn Menu where ever you specify
 
@@ -45,7 +48,8 @@ See `lambdaplayers/autorun_includes/shared/convars.lua`
 
 ***
 ## Lambda Console Commands
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976860-b1fe64c4-794b-4b29-a1c0-84e4927b101a.png)
+$\textsf{\normalsize Must be Shared!}$
 
 This function will allow you to create Console Commands using Lambda's Console Command Function. This will automatically create a setting in the Spawn Menu where ever you specify
 ```
@@ -68,7 +72,8 @@ See `lambdaplayers/autorun_includes/shared/d_consolecommands.lua`
 
 ***
 ## Lambda Universal Actions
-$\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
+![shared](https://user-images.githubusercontent.com/109770359/222976892-9f482238-24a0-409c-8fed-c6248437050c.png)
+$\textsf{\normalsize Server-Side}$
 
 Universal actions are functions that are randomly called during run time.
 This means Lambda players could randomly change weapons or randomly look at something and ect
@@ -85,7 +90,8 @@ See `lambdaplayers/autorun_includes/shared/lambda_universalactions.lua`
 
 ***
 ## Custom Profile Panel Settings
-$\color{orange}\textsf{\normalsize Client-Side / Shared}$
+![client](https://user-images.githubusercontent.com/109770359/222976929-6e760139-168f-4eca-8004-a5a26d57286a.png)
+$\textsf{\normalsize Client-Side}$
 
 This function will allow you to add custom settings to the Profile Panel. This means you can add custom variables to be saved/edited on Lambda Profiles.
 
@@ -114,7 +120,8 @@ See the [Friend System](https://github.com/IcyStarFrost/lambda-players-friendsys
 
 ***
 ## Entity Picking Up
-$\color{#03a9f4}\textsf{\normalsize Server-Side}$
+![server](https://user-images.githubusercontent.com/109770359/222976947-dee94227-edbc-4816-8efd-f889a7933d8e.png)
+$\textsf{\normalsize Server-Side}$
 
 *Pickup functions are the functions called when a Lambda Player wants to "pickup" a entity. For example, healing with a medkit and gaining armor by armor battery* 
 
@@ -131,7 +138,8 @@ See `lambdaplayers/autorun_includes/server/globals.lua`
 
 ***
 ## Custom Voice Types
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976954-24c09a0f-82e9-4260-addc-ae89bbbfe751.png)
+$\textsf{\normalsize Must be Shared!}$
 
 This function will allow you to register custom Voice Types which can be used with Lambda's Entity Method `:GetVoiceLine( voicetype )`
 
@@ -149,7 +157,8 @@ See `lambdaplayers/autorun_includes/shared/c_registervoicetypes.lua`
 
 ***
 ## Custom Text Chat Key Words
-$\color{#03a9f4}\textsf{\normalsize Server-Side / Shared}$
+![server](https://user-images.githubusercontent.com/109770359/222976968-c2d515dd-d0c6-4290-9f4d-b4cad7f69559.png)
+$\textsf{\normalsize Server-Side}$
 
 There are two different types of key words so let's go over each one.
 
@@ -175,7 +184,8 @@ See `lambdaplayers/autorun_includes/shared/lambda_textchatkeywords.lua`
 
 ***
 ## Custom Lambda Tool Gun Tools
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976984-9de9d3cc-41d9-4ad1-be1f-325d1eaa5248.png)
+$\textsf{\normalsize Must be Shared!}$
 
 This function will allow you to add custom tools that Lambda Player's can use with their tool gun. Best combined with Entity Limits if the tool creates entities.
 
@@ -191,7 +201,8 @@ Please See `lambdaplayers/autorun_includes/shared/lambda_toolguntools.lua` for e
 
 ***
 ## Custom Entity Limits
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976988-d3d2f7c9-27e9-4b3e-b48b-573dc109a6ef.png)
+$\textsf{\normalsize Must be Shared!}$
 
 *Entity limits can help limit a certain type of entity or range of entities. This should be used in conjunction with Tool gun tools that spawn entities or Build functions that spawn untracked entities*
 
@@ -209,7 +220,8 @@ See `lambdaplayers/autorun_includes/shared/lambda_entitylimits.lua`
 
 ***
 ## Custom Build Functions
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976995-a4082d95-046c-48d9-b4a5-9e36c0e16eec.png)
+$\textsf{\normalsize Must be Shared!}$
 
 *Build functions are functions that are called when a lambda player wants to build/spawn something. For example, prop spawning is used by this*
 
@@ -230,7 +242,8 @@ See `lambdaplayers/autorun_includes/shared/lambda_x_buildingfunctions.lua`
 
 ***
 ## Custom Personalities
-$\color{white}\textsf{\normalsize Must be Shared!}$
+![shared](https://user-images.githubusercontent.com/109770359/222976997-a5b0569c-2491-4ce2-a1a6-122a616d725f.png)
+$\textsf{\normalsize Must be Shared!}$
 
 *"Personalities" are functions that have chances ordered from highest to lowest applied to them. When a Lambda Player is in the idle state, each chance will be tested and if it succeeds, the function will run. Personalities are responsible for the decisions on building stuff or fighting*
 
