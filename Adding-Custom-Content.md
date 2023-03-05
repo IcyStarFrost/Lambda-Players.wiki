@@ -2,7 +2,7 @@
 Here you can find sections about adding your own custom content to Lambda Players
 
 
-$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+$\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
 
 
@@ -21,7 +21,7 @@ Custom Profile Pictures can be added by putting .png and .jpg images in either o
 <br>or
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > You can create sub folders in `custom_profilepictures` containing images to be able to organize your image files.
 
 
@@ -36,7 +36,7 @@ Sora
 Breen
 ```
 
-> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > **Due to a issue with JSON to Table conversion in GLua, you can only have a total of 15,000 names! Issues may occur if you go above that limit**
 
 
@@ -47,7 +47,7 @@ Files you want to import should go in:
 
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1041036572562296954/image.png)
 
-> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > Remember to Update Lambda Data or newly added names wont be registered.
 
 ## Custom Voice lines
@@ -73,7 +73,7 @@ For example, if your idle voices lines are located in
 
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1040465456131231754/image.png)
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > Any folders inside the directory will also be included so take advantage of this for better organization of your sound files.
 
 See the Voice Profile section to learn about what each voice type is used for. Note that this will not include any module's voice types. You will have to refer the module's description
@@ -83,7 +83,7 @@ See the Voice Profile section to learn about what each voice type is used for. N
 ## Voice Profiles
 Similar to Voice Packs for Zeta Players, Voice Profiles is a pack of voice lines that a individual Lambda can use. Think of it as a way of making specific voices instead of a massive mix of random voicelines. Unlike Custom Voice Lines, Voice Profiles will not be added to the list of Voice Lines. 
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > Lambda Players have backwards compatibility for Zeta Voice Packs. This means you can install Zeta VPs on the workshop and be able to use them for Lambda Players
 
 Voice Profiles can be added by creating folders in either of the following folders;
@@ -211,7 +211,7 @@ For the last button, `Request Server Profiles` will send a request to the Server
 
 ![image](https://user-images.githubusercontent.com/109770359/202869845-f0691422-129c-4a86-b15d-c05bf6ea043a.png)
 
-> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > Remember to Update Lambda Data or newly added profiles wont be registered.
 
 ![image](https://user-images.githubusercontent.com/109770359/202869883-cb336e9e-64e5-4c0b-8fbb-238adb896af0.png)
@@ -237,7 +237,7 @@ _Example of a Spray on a wall_
 
 You have to create the folders as they are not automatically created for you and can't be. 
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > You can add sub-folders in the `sprays` folder for better organization of your sprays.
 
 
@@ -286,7 +286,7 @@ Lastly, put any JSON formatted or newline formatted text files into your Text Pr
 ![image](https://user-images.githubusercontent.com/109770359/205223109-0054b7c1-2aec-49c7-a36d-9c2f8b0bed71.png)
 
 
-> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > Your text file names must be the exact same as a existing Text Type!
 
 If you don't know any of the default Text Types please read here https://github.com/IcyStarFrost/Lambda-Players/wiki/Text-Chat#text-types<br>
@@ -306,5 +306,5 @@ That is all that's to Text Profiles. It's that simple!
 
 ***
 
-$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+$\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
