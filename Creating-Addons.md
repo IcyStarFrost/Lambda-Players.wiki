@@ -2,7 +2,7 @@
 Here you will learn how to upload your custom content to the Garry's Mod Workshop. This page assumes you know what each custom content is and how they are used
 
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > When you are creating addons for Lambda Players, it is prefered you add [LambdaPlayers] as the first thing in your addon name just so it's easy to search for addons that add stuff to Lambda Players.
 
 ## Adding content
@@ -29,7 +29,7 @@ Addons that add custom names should have the following file path:
 Addons that add voice lines should have the following file path:
 <br>`ADDONNAME/sound/lambdaplayers/vo/custom/(possible folders are: death, taunt, idle, kill, laugh, assist, witness, panic, fall)/( Any sound files here.)`
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > It is preferable to use MP3 format instead of WAV format for storage and size reasons. WAV takes more size than .MP3 does.
 
 
@@ -60,7 +60,7 @@ Addons that add new texttypes should have this filepath:
 Addons that add **onto** existing texttypes should have this filepath:
 <br>`ADDONNAME/materials/lambdaplayers/texttypes/( JSON formatted or newline formatted text lines .VMT files go here )`
 
-$\color{orange}\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+$\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
 If you placed the text files in the filepath that adds onto another text type, you must have your files be renamed like `{Text Type}_{Unique Name}` For example, `idle_mycustomidlelines`. Since I put idle to the left of the underscore, those text lines will be added onto the existing lines in the idle text type. This is so you can prevent conflicts with other addons
 
 The reason why it's specific is so that they obey properly to either one of these
@@ -88,13 +88,13 @@ The middle panel shows you what is exactly going to be sent.
 You usually don't have to touch the right panel if you limited yourself to the above types of files.
 
 ![explanationmenu](https://user-images.githubusercontent.com/9823203/205642767-f1a6bc1e-8d72-4014-a815-87fc92a3a793.png)
-<br>$\color{orange}\textsf{\normalsize 1.}$ The image of your addon. It changes whenever you import a new one.
-<br>$\color{orange}\textsf{\normalsize 2.}$ The button to import an image. It is limited by types and size.
-<br>$\color{orange}\textsf{\normalsize 3.}$ The path to your addon.
-<br>$\color{orange}\textsf{\normalsize 4.}$ The name of your addon. This should start with `[LambdaPlayers]`
-<br>$\color{orange}\textsf{\normalsize 5.}$ The type of your addon. This should be `Server Content`
-<br>$\color{orange}\textsf{\normalsize 6.}$ The tags of your addon. This can be whatever you feel like fits.
-<br>$\color{orange}\textsf{\normalsize 7.}$ The button to publish your addon. It is greyed out until everything is correct.
+<br>$\textsf{\normalsize 1.}$ The image of your addon. It changes whenever you import a new one.
+<br>$\textsf{\normalsize 2.}$ The button to import an image. It is limited by types and size.
+<br>$\textsf{\normalsize 3.}$ The path to your addon.
+<br>$\textsf{\normalsize 4.}$ The name of your addon. This should start with `[LambdaPlayers]`
+<br>$\textsf{\normalsize 5.}$ The type of your addon. This should be `Server Content`
+<br>$\textsf{\normalsize 6.}$ The tags of your addon. This can be whatever you feel like fits.
+<br>$\textsf{\normalsize 7.}$ The button to publish your addon. It is greyed out until everything is correct.
 
 #### Exemple of creating addon
 I'm going to upload a weapon pack that I made for the Lambda Players.<br>
@@ -133,5 +133,5 @@ After that it will show up in the "My Workshop" tab and automatically load the s
 The final step is giving your newly uploaded content a description, extra images if you have any and to make it public if you want to. All of this is possible directly on the workshop page of your addon since you are the creator.
 <br>![ss (2022-12-05 at 02 22 38)](https://user-images.githubusercontent.com/9823203/205647608-8944e27c-b389-4b5c-92ae-bb2c4d470542.png)
 
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > It is recommended to put the Lambda Players workshop addon as a required item for your addon.
