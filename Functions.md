@@ -257,3 +257,85 @@ func( Entity lambda ) | function | The function that will be called if this pers
 ```
 
 See `lambdaplayers/autorun_includes/shared/lambda_personalityfuncs.lua`
+
+***
+## Lambda's File System
+![shared](https://user-images.githubusercontent.com/109770359/222976997-a5b0569c-2491-4ce2-a1a6-122a616d725f.png)
+$\textsf{\normalsize Shared}$
+
+Lambdas have a set of functions for making file handling easier.
+
+```
+LAMBDAFS:WriteFile( filename, content, type ) 
+
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+content | String or Table | The string/table content that will be written. If string, you must set the type to nil! If table, you must set the type to either json or compressed!
+type | string | How the provided table should be written. Values are "json" or "compressed". If the content is a string, set this to nil
+```
+
+```
+LAMBDAFS:ReadFile( filename, type, path )
+
+filename | String | The file path to read from. See the file.Read() function https://wiki.facepunch.com/gmod/file.Read
+type | string | How should the file be read and returned. Values are "json" or "compressed". For example, if the file you are reading from is a json, input "json" and this function will return the table the json has. Likewise for compressed. Leave nil if you just want the raw text
+path | string | The Game path to search from. See https://wiki.facepunch.com/gmod/File_Search_Paths. Leave nil for the DATA path
+```
+
+```
+Updates or creates a new file containing a sequential table
+type should be json or compressed
+
+LAMBDAFS:UpdateSequentialFile( filename, addcontent, type ) 
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+addcontent | any | The content to add to the table
+type | string | How the table should be encoded. Values are "json" or "compressed"
+```
+
+```
+Updates or creates a new file containing a table that uses strings as keys
+type should be json or compressed
+
+LAMBDAFS:UpdateKeyValueFile( filename, addcontent, type ) 
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+addcontent | table | A table with a key and a value. The key will be the key written to the file's table which will contain the value of the addcontent table
+type | string | How the table should be encoded. Values are "json" or "compressed"
+```
+
+```
+SQ short for Sequential
+Removes a value from the specified file containing a sequential table
+
+LAMBDAFS:RemoveVarFromSQFile( filename, var, type )
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+var | any | The value to remove from the table
+type | string | How the table should be encoded. Values are "json" or "compressed"
+```
+
+```
+KV short for Key Value
+Removes a key from the specified file containing a table that uses strings as keys
+
+LAMBDAFS:RemoveVarFromKVFile( filename, key, type )
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+key | any | The key to remove from the table
+type | string | How the table should be encoded. Values are "json" or "compressed"
+```
+
+```
+If a file has the provided value
+Only works if the file contains a sequential table
+
+LAMBDAFS:FileHasValue( filename, value, type ) 
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+value | any | The value to check for
+type | string | How the table is encoded. Values are "json" or "compressed"
+```
+
+```
+Returns if the specified key's value exists
+
+LAMBDAFS:FileKeyIsValid( filename, key, type ) 
+filename | String | The file path to write to. See the file.Write() function https://wiki.facepunch.com/gmod/file.Write
+key| any | The key to check
+type | string | How the table is encoded. Values are "json" or "compressed"
+```
