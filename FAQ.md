@@ -1,10 +1,13 @@
 # Why am I crashing with Lambdas?
 
+
 There could be numerous of reasons why you are crashing. Here are the known reasons for crashes:
 
 * You have too many addons running. Try cutting down on your addon count
 * You are playing a map that's too complex and large. I.E gm_fork. Try to play in smaller and less complicated maps like gm_construct. Pathfinding is expensive
 * You have Serverside ragdolls turned on in Utilities. Turn it off
+
+***
 
 # Will Lambdas support other gamemodes?
 
