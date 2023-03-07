@@ -15,6 +15,8 @@ There could be numerous of reasons why you are crashing. Here are the known reas
 
 Reason being these are nextbots. They can't and won't ever because they simply aren't actual players.
 
+***
+
 # Will Lambdas support SWEPs I have installed?
 
 Lambdas used to be able to use SWEPs but that feature was long been removed. Reason the feature was removed because it was unstable and relied on the unreliable fake isplayer feature. Nextbots are not meant to be faked as players in code in general.
