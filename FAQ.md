@@ -22,4 +22,6 @@ Reason being these are nextbots. They can't and won't ever because they simply a
 
 Lambdas used to be able to use SWEPs but that feature was long been removed. Reason the feature was removed because it was unstable and relied on the unreliable fake isplayer feature. Nextbots are not meant to be faked as players in code. That should be reserved for actual fake client bots. I.e bots created by the console command `bot`
 
+# Lambda Player aren't moving around, or doing anything, why?
 
+You're most likely playing on a map that doesn't have a navmesh. Lambda Players can move around, but will not fully be 100% functional. To create a navmesh, do `nav_generate`. If you get and error with `"No walkable seed found"`, do `nav_mark_walkable`, then `nav_generate`.
