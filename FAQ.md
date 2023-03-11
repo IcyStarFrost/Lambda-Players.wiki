@@ -6,7 +6,7 @@ There could be numerous of reasons why you are crashing. Here are the known reas
 * You have too many addons running. Try cutting down on your addon count
 * You are playing a map that's too complex and large. I.E gm_fork. Try to play in smaller and less complicated maps like gm_construct. Pathfinding is expensive
 * You have Serverside ragdolls turned on in Utilities. Turn it off. 
-    - **While unconfirmed, it's speculated that x86-64 branch will crash when a NPC/NextBot dies if their ragdoll is Serverside. It won't crash if it's clientside ragdolls.**
+    - **While unconfirmed, it's speculated that x86-64 branch will crash when a NPC/NextBot is killed, and if their ragdoll is Serverside. It won't crash if it's clientside ragdolls.**
 
 ***
 
