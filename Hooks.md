@@ -261,9 +261,6 @@ $\textsf{\normalsize Server-Side}$
 
 Called when a Lambda switches to a new weapon
 
-> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> This isn't called when Lambdas switch to SWEPs. Use LambdaOnSwitchWeaponSWEP hook for that
-
 ***
 ### `LambdaOnAttackTarget( Entity lambda, Entity target)`
 ![server](https://user-images.githubusercontent.com/109770359/222978414-4a4b94c7-5b2e-44ad-bc1a-bc454748e3ce.png)
