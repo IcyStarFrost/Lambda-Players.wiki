@@ -25,3 +25,33 @@ Lambdas used to be able to use SWEPs but that feature was long been removed. Rea
 # Lambda Player aren't moving around, or doing anything, why?
 
 You're most likely playing on a map that doesn't have a navmesh. Lambda Players can move around, but will not fully be 100% functional. To create a navmesh, do `nav_generate`. If you get and error with `"No walkable seed found"`, do `nav_mark_walkable`, then `nav_generate`.
+
+# Why do Lambda Sprays randomly turn into missing textures? And why does it print `Material SPRAYPATH has bad reference count 0 when being bound` in console?
+
+.PNG and .JPG sprays tend to have this issue while .VTF sprays do not have this issue. We can't tell you why this happens but there is a fix for this.
+
+First you need to navigate to your gmod's cfg folder. You can find it at: `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\cfg`
+
+If you don't know how to find it you can also click `Browse Local Files` in steam like this
+
+![image](https://user-images.githubusercontent.com/109770359/224511549-dd0d0efc-1cac-4d48-9250-853ee2521568.png)
+
+Once done you will get here
+
+![image](https://user-images.githubusercontent.com/109770359/224511617-38e2aa7e-a39e-4279-9423-3f54d09ceaf5.png)
+
+Next, you need to go into the `garrysmod` folder. After that, go into the `cfg` folder. Once you are in the `cfg` folder find the file named `autoexec.cfg`. When you find the file open it. You can open it in notepad or whatever text editing software you have. All you have to do now is put `mat_queue_mode 2` in the file and save. It should look something like this:
+
+![image](https://user-images.githubusercontent.com/109770359/224511700-1d0a4411-9bea-4b5c-ab9e-5bc6e1c5ca18.png)
+
+That's it! Now restart gmod if you have it open and your sprays should no longer turn into missing textures randomly. If it persists, consider going to the 64 bit branch of gmod. You can simply do that by changing the beta to this
+
+![image](https://user-images.githubusercontent.com/109770359/224511767-b5aeb02a-21f4-40f5-8b6c-36339a721dcb.png)
+
+
+
+
+
+
+
+
