@@ -29,6 +29,9 @@ $\textsf{\normalsize Server-Side}$
 
 Called when a Lambda Player is about to type a message. Return a string to override the text
 
+> $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> This is only called when a Lambda Player naturally types a message and not by external means.
+
 ***
 ### `LambdaPlayerSay( Entity lambda, String text, Bool teamOnly )`
 ![server](https://user-images.githubusercontent.com/109770359/222978168-9736ee81-f093-4564-a660-15dc646bb836.png)
