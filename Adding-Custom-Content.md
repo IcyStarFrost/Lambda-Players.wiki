@@ -10,8 +10,9 @@ You must go into Utilities and click `Update Lambda Data` after any changes rela
 ***
 
 ## Profile Pictures
+By default, each Lambda's profile picture is the spawnicon of their playermodel. This will show you how to add custom profile picture images to the Lambdas
 
-Profile Pictures can be seen via the default Garry's Mod Scoreboard or Voice Chat Popups
+Profile Pictures can be seen via the default Garry's Mod Scoreboard, Voice Chat Popups, or by whatever other way.
 
 ![image](https://user-images.githubusercontent.com/109770359/218589161-01cc8e0e-9153-4fa3-8d88-b09843b65bc5.png)
 
