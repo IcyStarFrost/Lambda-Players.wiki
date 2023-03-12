@@ -23,6 +23,13 @@ See function `:ExportLambdaInfo()` for profileinfo table structure
 
 
 ***
+### `LambdaOnStartTyping( Entity lambda, String text, String texttype )`
+![server](https://user-images.githubusercontent.com/109770359/222978168-9736ee81-f093-4564-a660-15dc646bb836.png)
+$\textsf{\normalsize Server-Side}$
+
+Called when a Lambda Player is about to type a message. Return a string to override the text
+
+***
 ### `LambdaPlayerSay( Entity lambda, String text, Bool teamOnly )`
 ![server](https://user-images.githubusercontent.com/109770359/222978168-9736ee81-f093-4564-a660-15dc646bb836.png)
 $\textsf{\normalsize Server-Side}$
