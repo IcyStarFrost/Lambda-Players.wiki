@@ -9,7 +9,7 @@ Here you will learn how to upload your custom content to the Garry's Mod Worksho
 
 ### Profile Pictures
 Addons that add profile pictures should have the following file path:
-<br>`ADDONNAME/materials/lambdaplayers/custom_profilepictures/( Any .png/.jpg image files)`
+<br>`ADDONNAME/materials/lambdaplayers/custom_profilepictures/( Any .png/.jpg/.vtf image files)`
 
 
 ***
