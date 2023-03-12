@@ -1,5 +1,5 @@
 ## Introduction
-Here you will learn how to upload your custom content to the Garry's Mod Workshop. This page assumes you know what each custom content is and how they are used
+Here you will learn how to upload your custom content to the Garry's Mod Workshop. This page assumes you know what each custom content is and how they are used. If you don't know what a certain thing is, please visit the [Adding Custom Content](https://github.com/IcyStarFrost/Lambda-Players/wiki/Adding-Custom-Content) page.
 
 
 > $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
