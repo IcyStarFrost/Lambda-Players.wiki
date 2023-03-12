@@ -17,7 +17,7 @@ Profile Pictures can be seen via the default Garry's Mod Scoreboard, Voice Chat 
 ![image](https://user-images.githubusercontent.com/109770359/218589161-01cc8e0e-9153-4fa3-8d88-b09843b65bc5.png)
 
 
-Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;
+Custom Profile Pictures can be added by putting .png, .vtf, and .jpg images in either of these folders;
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures`
 <br>or
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
