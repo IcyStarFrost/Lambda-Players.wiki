@@ -1,5 +1,5 @@
 ## Introduction
-Here you can find official addons for Lambda Players 
+Here you can find official addons for Lambda Players made by StarFrost
 
 
 ## [Seat Module](https://github.com/IcyStarFrost/lambda-seat-module)
