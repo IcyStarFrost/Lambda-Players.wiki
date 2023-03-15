@@ -8,6 +8,10 @@ There could be numerous of reasons why you are crashing. Here are the known reas
 * You have Serverside ragdolls turned on in Utilities. Turn it off. 
     - **While unconfirmed, it's speculated that x86-64 branch will crash when a NPC/NextBot is killed, and if their ragdoll is Serverside. It won't crash if it's clientside ragdolls.**
 
+### Can you fix the crashing?
+
+Unfortunately no. We would need access to gmod's source code to be able to fix crashes
+
 ***
 
 # Will Lambdas support other gamemodes?
