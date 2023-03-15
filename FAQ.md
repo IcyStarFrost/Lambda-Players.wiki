@@ -47,7 +47,7 @@ Once done you will get here
 
 Next, you need to go into the `garrysmod` folder. After that, go into the `cfg` folder. Once you are in the `cfg` folder find the file named `autoexec.cfg`. When you find the file open it. You can open it in notepad or whatever text editing software you have. All you have to do now is put `mat_queue_mode 2` in the file and save. It should look something like this:
 
-![image](https://user-images.githubusercontent.com/109770359/224511700-1d0a4411-9bea-4b5c-ab9e-5bc6e1c5ca18.png)
+![image](https://user-images.githubusercontent.com/109770359/225456371-3ea0b0ad-8060-484d-bfba-f861ef43cfa5.png)
 
 That's it! Now restart gmod if you have it open and your sprays should no longer turn into missing textures randomly. If it persists, consider going to the 64 bit branch of gmod. You can simply do that by changing the beta to this
 
