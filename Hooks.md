@@ -87,11 +87,23 @@ Called when a Lambda is about to use a building function such as spawning a prop
 *The hooks below can be used to add onto certain features of the lambdas*
 
 ***
-### `LambdaOnKilled( Entity lambda, CTakeDamageInfo info  )`
+### `LambdaOnKilled( Entity lambda, CTakeDamageInfo info, Bool isSilent )`
 ![server](https://user-images.githubusercontent.com/109770359/222978236-6d3212f8-9be9-4237-9dbf-66bb36436fd2.png)
 $\textsf{\normalsize Server-Side}$
 
-Called when a Lambda Player is killed. This hook can be used to add onto the ENT:OnKilled() hook each Lambda Player has
+*isSilent is when Lambda dies without creating a ragdoll, weapon prop, killfeed and making a death sound*
+
+Called after the `LambdaOnPreKilled` hook when a Lambda Player is killed. This hook can be used to add onto the ENT:OnKilled() hook each Lambda Player has
+
+
+***
+### `LambdaOnPreKilled( Entity lambda, CTakeDamageInfo info, Bool isSilent )`
+![server](https://user-images.githubusercontent.com/109770359/222978236-6d3212f8-9be9-4237-9dbf-66bb36436fd2.png)
+$\textsf{\normalsize Server-Side}$
+
+*isSilent is when Lambda dies without creating a ragdoll, weapon prop, killfeed and making a death sound*
+
+Called before the `LambdaOnKilled` hook when a Lambda Player is killed. Returning true will prevent Lambda from dying
 
 
 ***
@@ -121,7 +133,7 @@ Called when someone that is not the Lambda Player takes damage.
 
 
 ***
-### `LambdaOnThink( Entity lambda, Entity lambdaWeaponEntity )`
+### `LambdaOnThink( Entity lambda, Entity lambdaWeaponEntity, Bool isDead )`
 ![shared](https://user-images.githubusercontent.com/109770359/222978265-5ffc348a-9cea-44a9-aecc-0cbb80d6e801.png)
 $\textsf{\normalsize Server-Side and Client-Side}$
 
@@ -211,7 +223,7 @@ Called when a Lambda Player lands on the ground
 
 
 ***
-### `OnLeaveGround( Entity lambda, Entity ent )`
+### `LambdaOnLeaveGround( Entity lambda, Entity ent )`
 ![server](https://user-images.githubusercontent.com/109770359/222978361-92a5a19d-9fc0-4462-9f8e-52655c62fb15.png)
 $\textsf{\normalsize Server-Side}$
 
@@ -272,11 +284,11 @@ $\textsf{\normalsize Server-Side}$
 Called when a Lambda switches to a new weapon
 
 ***
-### `LambdaOnAttackTarget( Entity lambda, Entity target)`
+### `LambdaOnAttackTarget( Entity lambda, Entity target )`
 ![server](https://user-images.githubusercontent.com/109770359/222978414-4a4b94c7-5b2e-44ad-bc1a-bc454748e3ce.png)
 $\textsf{\normalsize Server-Side}$
 
-Called when a Lambda begins to attack someone
+Called when a Lambda begins to attack someone. Return true to prevent Lambda from attacking
 
 
 ***
@@ -285,3 +297,13 @@ Called when a Lambda begins to attack someone
 $\textsf{\normalsize Server-Side}$
 
 Called when a Lambda is attempting to jump. Return true to prevent Lambda from jumping
+
+
+***
+### `LambdaOnChangeState( Entity lambda, String oldState, String newState )`
+![server](https://user-images.githubusercontent.com/109770359/222978420-7f284d0f-426e-445a-a022-f3904952fffd.png)
+$\textsf{\normalsize Server-Side}$
+
+*oldState is a state Lambda is currently in; newState is a state Lambda is changing to*
+
+Called when a Lambda is trying to change its state. Return true to prevent Lambda from changing state
