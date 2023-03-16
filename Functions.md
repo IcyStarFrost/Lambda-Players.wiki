@@ -339,3 +339,7 @@ filename | String | The file path to write to. See the file.Write() function htt
 key| any | The key to check
 type | string | How the table is encoded. Values are "json" or "compressed"
 ```
+
+# Lambda Method Functions
+
+Have a look in `lambdaplayers/lambda` folder for every method function that can be used on a Lambda Entity.
