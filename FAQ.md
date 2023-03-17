@@ -56,6 +56,8 @@ You may have a module or addon that is causing issues for the Lambdas. Try to di
 
 You're most likely playing on a map that doesn't have a navmesh. To create a navmesh, do `nav_generate`. If you get and error with `"No walkable seed found"`, do `nav_mark_walkable`, then `nav_generate`.
 
+***
+
 # Why do Lambda Sprays randomly turn into missing textures? And why does it print `Material SPRAYPATH has bad reference count 0 when being bound` in console?
 
 .PNG and .JPG sprays tend to have this issue while .VTF sprays do not have this issue. We can't tell you why this happens but there is a fix for this.
