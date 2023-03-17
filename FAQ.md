@@ -33,6 +33,8 @@ Please visit this page https://github.com/IcyStarFrost/Lambda-Players/wiki/Addin
 
 Lambdas used to be able to use SWEPs but that feature was long been removed. Reason the feature was removed because it was unstable and relied on the unreliable fake isplayer feature. Nextbots are not meant to be faked as players in code. That should be reserved for actual fake client bots. I.e bots created by the console command `bot`
 
+***
+
 # Lambda Player aren't moving around, or doing anything, why?
 
 You're most likely playing on a map that doesn't have a navmesh. Lambda Players can move around, but will not fully be 100% functional. To create a navmesh, do `nav_generate`. If you get and error with `"No walkable seed found"`, do `nav_mark_walkable`, then `nav_generate`.
@@ -59,6 +61,9 @@ That's it! Now restart gmod if you have it open and your sprays should no longer
 
 ![image](https://user-images.githubusercontent.com/109770359/224511767-b5aeb02a-21f4-40f5-8b6c-36339a721dcb.png)
 
+***
+
+# What's a Text Type?
 
 
 
