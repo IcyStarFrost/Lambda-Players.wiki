@@ -37,7 +37,13 @@ Lambdas used to be able to use SWEPs but that feature was long been removed. Rea
 
 # Lambda Player aren't moving around, or doing anything, why?
 
-You're most likely playing on a map that doesn't have a navmesh. Lambda Players can move around, but will not fully be 100% functional. To create a navmesh, do `nav_generate`. If you get and error with `"No walkable seed found"`, do `nav_mark_walkable`, then `nav_generate`.
+You may have a module or addon that is causing issues for the Lambdas. Try to disable your addons except for Lambda Players and see if they start working.
+
+***
+
+# Why are my Lambdas walking straight into walls and aren't pathfinding?
+
+You're most likely playing on a map that doesn't have a navmesh. To create a navmesh, do `nav_generate`. If you get and error with `"No walkable seed found"`, do `nav_mark_walkable`, then `nav_generate`.
 
 # Why do Lambda Sprays randomly turn into missing textures? And why does it print `Material SPRAYPATH has bad reference count 0 when being bound` in console?
 
