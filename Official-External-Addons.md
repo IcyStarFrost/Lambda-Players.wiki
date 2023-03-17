@@ -75,6 +75,8 @@ This module will add the `mediawatch` Voice Type for use in Voice lines/Voice Pr
 
 ![image](https://user-images.githubusercontent.com/109770359/220256931-e1c6c906-b3b8-4635-8cff-f57a6aaa8f3c.png)
 
+***
+
 ## [Admin Module](https://github.com/IcyStarFrost/lambda-admin-module)
 
 A addon for Lambda Players that allows Lambdas to become admins and enforce certain rules. Rule breakers will be jailed and interrogated and later punished.
@@ -90,6 +92,11 @@ A addon for Lambda Players that allows Lambdas to build/paste registered duplica
 *Lambda building a dupe*
 
 ![image](https://user-images.githubusercontent.com/109770359/224843529-81fedbbc-12f8-43a0-b0c3-da626bf01396.png)
+
+***
+
+## [Nextbot Fearing Module](https://github.com/IcyStarFrost/lambda-nextbotfear)
+A module for Lambda Players that adds two new settings to make Lambdas run away from 2D nextbots and DRGBase Nextbots
 
 
 
