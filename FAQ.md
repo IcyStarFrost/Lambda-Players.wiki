@@ -64,6 +64,12 @@ That's it! Now restart gmod if you have it open and your sprays should no longer
 ***
 
 # What's a Text Type?
+A text type is essentially a type of list of text lines that are used in a specific context. For example, text type `deathbyplayer` is a list of text lines used when a Lambda Players is killed by other lambdas or real players
+
+# What's a Voice Type?
+
+Pretty much the same thing as Text Types except these a voice lines. Voice types are a type of list of voice lines that are used in a specific situations. For example, voice type `witness` is used when a Lambda Player sees something die
+
 
 
 
