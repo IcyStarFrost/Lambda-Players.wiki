@@ -37,7 +37,8 @@ Lambdas used to be able to use SWEPs but that feature was long been removed. Rea
 
 # Lambda Player aren't moving around, or doing anything, why?
 
-You may have a module or addon that is causing issues for the Lambdas. Try to disable your addons except for Lambda Players and see if they start working.
+You may have a module or addon that is causing issues for the Lambdas. Try to disable your addons except for Lambda Players and see if they start working. If they continue to not do anything, please turn on Debug in debugging options and take a screenshot of the information that hovers above the broken lambda and post a issue here on GitHub
+
 
 ***
 
