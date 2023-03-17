@@ -15,6 +15,16 @@ Unfortunately no. We would need access to gmod's source code to be able to fix c
 
 ***
 
+# My Lambdas won't show up in a custom killfeed I have.
+
+Turn on `Call OnNPCKilled Hook` in `Lambda Server Settings`.
+
+### Their names won't show in the custom killfeed. It just shows "Lambda Players"
+
+The addon author needs to make support for Lambda Players in order for their names to be properly shown on the killfeed.
+
+***
+
 # Will Lambdas support other gamemodes?
 
 ![cobra-kai-terry-silver](https://user-images.githubusercontent.com/109770359/223331060-a48182cc-b01d-4927-8bdc-c8c11b99f310.gif)
