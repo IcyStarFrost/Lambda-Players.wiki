@@ -277,7 +277,7 @@ To create a Text Profile, start by creating the Text Profile folder in either of
 <br>or
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\textprofiles`
 
-After that, create a folder with whatever name you want your Text Profile to have;
+After that, create a folder with whatever name you want your Text Profile to have. For example,
 <br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\shane`
 
 Lastly, put any JSON formatted or newline formatted text files into your Text Profile.
@@ -295,10 +295,10 @@ If you are adding to a Text Type added by an addon, either see if the addon docu
 
 Examples:
 
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\idle.txt`<br>
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\shane\idle.txt`<br>
 Lambdas using this Text Profile will now use whatever is in the idle text file
 
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\deathbyplayer.txt`<br>
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\textprofiles\shane\deathbyplayer.txt`<br>
 Lambdas using this Text Profile will now use whatever is in the deathbyplayer text file when they are killed by a player
 
 That is all that's to Text Profiles. It's that simple!
