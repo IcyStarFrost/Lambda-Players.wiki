@@ -30,7 +30,10 @@ Addons that add voice lines should have the following file path:
 <br>`ADDONNAME/sound/lambdaplayers/vo/custom/(possible folders are: death, taunt, idle, kill, laugh, assist, witness, panic, fall)/( Any sound files here.)`
 
 > $\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> It is preferable to use MP3 format instead of WAV format for storage and size reasons. WAV takes more size than .MP3 does.
+> It is preferable to use MP3 format instead of WAV format for storage and size reasons. WAV takes more size than .MP3 does. 
+
+$\textsf{\LARGE\&#9888;\kern{0.2cm}\Large Important}$ <br>
+Make sure that the sound files have a unique name, so they won't override any other sounds that may have the same name.
 
 
 
