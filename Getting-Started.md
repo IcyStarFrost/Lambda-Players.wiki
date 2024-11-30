@@ -6,5 +6,5 @@ Whether you are new to Lambda Players or are a returning user, welcome to the "G
 Here we will begin to break down each category of options into what features they affect and how their respective features work in a descending order as seen in the spawnmenu
 
 > **NOTE:**
-> This assumes no modules are installed and the all the categories seen are from the base addon! We are only gonna cover the categories that are in the base addon!
+> This assumes no modules are installed and all the categories seen are from the base addon! We are going to only cover the categories that are in the base addon!
 
